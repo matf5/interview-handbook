@@ -152,7 +152,7 @@ table{font-size:12px}
 <body>
 <div class="wrap">
 <div class="layout">
-<aside class="sidebar" aria-label="侧边导航"><nav class="toc" aria-label="目录"><div class="toc-group"><span class="toc-label">一 · 前端基础</span><div class="toc-links"><a href="#loop">事件循环 &amp; Promise：微任务永远插队</a><a href="#node-loop">Node 事件循环：六个阶段 + libuv 线程池</a><a href="#browser">从输入 URL 到可交互：一次请求的完整一生</a><a href="#http">HTTP / 缓存 / 跨域：一套图讲完</a><a href="#security">XSS / CSRF + 登录鉴权：攻击怎么发生，防在哪层</a><a href="#css">CSS 布局速记：盒模型、BFC、Flex / Grid</a><a href="#ast">AST 的原理：词法分析 → 语法分析 → 树怎么生成</a><a href="#memory">内存占用统计怎么做：先分清“看什么数”，再定“怎么采”</a></div></div><div class="toc-group"><span class="toc-label">二 · 框架原理</span><div class="toc-links"><a href="#vue2">Vue2 响应式：defineProperty + Dep / Watcher</a><a href="#vue3">Vue3 响应式：Proxy + track / trigger</a><a href="#vue-compare">Vue2 vs Vue3 全对比：生命周期、原理、API、迁移</a><a href="#vue-faq">Vue 高频面试题：十二道必答题，每道只背一个得分点</a><a href="#vue-upgrade">Vue2 升 Vue3 要考虑什么：一张清单 + 一条渐进路线</a><a href="#micro-fe">微前端原理：先讲组织问题，再讲五种路线、隔离、通信与选型</a><a href="#react">React：一次更新怎么走完 + 状态放哪</a><a href="#react-faq">React 高频追问：Fiber、Diff、Hooks 原理与并发</a><a href="#state">状态管理原理：Redux / Zustand / MobX / Atom / Vuex / Pinia</a></div></div><div class="toc-group"><span class="toc-label">三 · 渲染与性能</span><div class="toc-links"><a href="#vlist">虚拟列表：只渲染看得见的那十几行</a><a href="#eltable">Element UI 表格为什么卡：一份数据渲染三份 DOM，和 el-table-v2 的解法</a><a href="#chart">10 万+ 数据点曲线图：先减数据，再谈渲染</a><a href="#perf">前端性能优化：先拆 LCP，再对症下药</a><a href="#perf-scenarios">性能场景题：十个场景，同一套打法——先定位，再优化</a><a href="#perf-debug">前端性能排查与优化：先归因，再动手，最后同讲法验收</a><a href="#engines">渲染引擎、JS 引擎与 CPU / GPU：代码最后怎么变成像素</a><a href="#perf-measure">H5 性能采集与聚合：从一次访问算到线上 P75</a><a href="#rn-perf">RN 性能测量：冷启动、内容可见、交互反馈、慢帧</a><a href="#render-modes">DOM / SVG / Canvas 2D / WebGL：一张图看懂四条渲染路径</a><a href="#canvas-webgl">Canvas 2D 每帧自己画，WebGL 把管线交给 GPU</a><a href="#render-perf">渲染性能优化：先定位瓶颈，再按瓶颈选手段</a><a href="#web-vitals">Google 官方性能指标：Core 只有 3 个，INP 与 RUM 怎么采</a><a href="#page-perf">分析一个页面性能：先定指标和分群，再拿一条样本做归因</a></div></div><div class="toc-group"><span class="toc-label">四 · 构建与工程化</span><div class="toc-links"><a href="#build">Webpack vs Vite + TypeScript 速记</a><a href="#tooling">Webpack / Vite 深挖 + npm 包的导出（exports）</a><a href="#monorepo">npm / pnpm 之争 + Nx vs Turborepo</a><a href="#webpack-flow">Webpack 面经：基本概念 + 完整构建流程</a></div></div><div class="toc-group"><span class="toc-label">五 · 计算机基础与手写题</span><div class="toc-links"><a href="#more">深拷贝 &amp; 设计模式：一页速记</a><a href="#patterns">设计模式实例图鉴：每个模式都落到具体场景里</a><a href="#prep-4">计算机基础：数据结构、算法与手写题</a><a href="#prep-13">Coding 题：四道必练题，带思考过程与验收</a></div></div><div class="toc-group"><span class="toc-label">六 · 服务端与全栈</span><div class="toc-links"><a href="#fs-map">全栈能力地图：面试官到底在分哪几层考你</a><a href="#fs-node">Node 服务一条链：一个请求在你的服务里怎么被处理干净</a><a href="#fs-deploy">部署与可观测：上线不是结束，是另一条链的开始</a><a href="#tech-platform">实现一个技术中台服务要考虑什么：先服务业务，再谈技术</a><a href="#node-core">Node 核心三件套：模块怎么加载、二进制怎么流、错误怎么收</a><a href="#node-scale">洋葱模型、多进程与 Redis：Node 怎么从一个进程长成一个服务</a><a href="#node-prod">Node 上生产：校验、限流熔断、优雅关闭、日志监控</a><a href="#ssr">服务端渲染过程：从请求到可交互</a><a href="#node-ssr">Node + Express 手写 SSR：没有框架替你做决定，整条链自己接</a><a href="#backend">后端全链路：一个请求在服务端经历什么</a><a href="#api">接口设计：REST、分页、错误码与幂等</a><a href="#db">数据库：索引、事务与表设计（前端要懂的那部分）</a><a href="#cache">缓存三大问题、消息队列与实时通信</a><a href="#next">Next.js：不是新渲染原理，是把渲染策略做成框架约定</a><a href="#nuxt">Nuxt.js：同一套 SSR 思想，换成 Vue + Nitro 来实现</a><a href="#ssr-frameworks">Next vs Nuxt vs 手写 Node：一张表选完 SSR 框架</a><a href="#ssr-decide">SSR 决策、鉴权、限流与 CDN：先画依赖，再谈收益</a><a href="#ssr-from-zero">从 0 把一个页面接入 SSR：先算账，再选形态，最后才写代码</a><a href="#ssr-machines">接入 SSR 涉及什么机器：CSR 只要两类，SSR 要多一层渲染机</a><a href="#ssr-gateway">网关怎么分流 SSR / CSR，服务端三指标与 CLS 怎么算</a></div></div><div class="toc-group"><span class="toc-label">七 · 跨端与样式适配</span><div class="toc-links"><a href="#i18n">国际化 / 本地化：语言是请求级上下文，不是全局变量</a><a href="#rn">跨端总论 + RN 专题：先记一个模型，再看 RN 怎么取舍</a><a href="#h5-style">H5 样式适配：先搞清三组数，再谈单位</a><a href="#rn-style">RN 样式适配：Yoga 只算布局，样式没有 CSS 那套</a><a href="#multi-style">H5 多端样式适配：同一份样式描述，多端怎么对得上</a><a href="#mobile-pitfalls">移动端常见坑：十个坑，按“先定位再修”讲</a><a href="#rn-pitfalls">RN 常见坑：十个坑，按“线程 → 列表 → 桥 → 平台”讲</a><a href="#responsive">响应式与自适应架构设计：先分清，再定分层</a></div></div><div class="toc-group"><span class="toc-label">八 · 开放问题与系统设计</span><div class="toc-links"><a href="#fs-design">全栈系统设计答题框架：任何题都按这六步走，不慌</a><a href="#prep-1">怎么思考：五套回答框架，全部题目都套它们</a><a href="#prep-14">开放设计题：五道现场题，怎么想</a><a href="#prep-12">生产管理系统：列表、竞态、大数据、版本冲突</a></div></div><div class="toc-group"><span class="toc-label">九 · 项目拆解思路</span><div class="toc-links"><a href="#prep-3">项目深挖：怎么讲才经得起追问</a></div></div><div class="toc-group"><span class="toc-label">十 · 软技能与面试策略</span><div class="toc-links"><a href="#prep-2">自我介绍：两分钟版，只背结构，不背逐字稿</a><a href="#prep-16">HR 常见题与反问清单</a></div></div><div class="toc-group"><span class="toc-label">十一 · AI 与 Agent</span><div class="toc-links"><a href="#ag-map">Agent 面试地图：五层考点，别只停在「会调 API」</a><a href="#ag-design">Agent 系统设计框架：给任何 Agent 题都能套的六个格子</a><a href="#ag-tools">工具调用深挖：Schema、报错、重试，和 MCP 到底何时才需要</a><a href="#ag-prod">评测、成本与安全：Demo 到生产之间隔着这一节</a><a href="#agent">AI Agent 思路：一个带工具的循环，不是一次问答</a><a href="#sse">SSE 流式：单向推送、断线重连与增量渲染</a><a href="#rag">AI 专题：LLM → RAG → Agent → 评测安全，给模型加约束的四层工程</a><a href="#agent-memory">Agent 上下文管理与记忆：模型本身无记忆，记忆是工程外挂</a></div></div></nav></aside>
+<aside class="sidebar" aria-label="侧边导航"><nav class="toc" aria-label="目录"><div class="toc-group"><span class="toc-label">一 · 前端基础</span><div class="toc-links"><a href="#loop">事件循环 &amp; Promise：微任务永远插队</a><a href="#node-loop">Node 事件循环：六个阶段 + libuv 线程池</a><a href="#browser">从输入 URL 到可交互：一次请求的完整一生</a><a href="#http">HTTP / 缓存 / 跨域：一套图讲完</a><a href="#security">XSS / CSRF + 登录鉴权：攻击怎么发生，防在哪层</a><a href="#css">CSS 布局速记：盒模型、BFC、Flex / Grid</a><a href="#ast">AST 的原理：词法分析 → 语法分析 → 树怎么生成</a><a href="#memory">内存占用统计怎么做：先分清“看什么数”，再定“怎么采”</a><a href="#linkage-sub">联动与细粒度订阅</a></div></div><div class="toc-group"><span class="toc-label">二 · 框架原理</span><div class="toc-links"><a href="#vue2">Vue2 响应式：defineProperty + Dep / Watcher</a><a href="#vue3">Vue3 响应式：Proxy + track / trigger</a><a href="#vue-compare">Vue2 vs Vue3 全对比：生命周期、原理、API、迁移</a><a href="#vue-faq">Vue 高频面试题：十二道必答题，每道只背一个得分点</a><a href="#vue-upgrade">Vue2 升 Vue3 要考虑什么：一张清单 + 一条渐进路线</a><a href="#micro-fe">微前端原理：先讲组织问题，再讲五种路线、隔离、通信与选型</a><a href="#react">React：一次更新怎么走完 + 状态放哪</a><a href="#react-faq">React 高频追问：Fiber、Diff、Hooks 原理与并发</a><a href="#state">状态管理原理：Redux / Zustand / MobX / Atom / Vuex / Pinia</a></div></div><div class="toc-group"><span class="toc-label">三 · 渲染与性能</span><div class="toc-links"><a href="#vlist">虚拟列表：只渲染看得见的那十几行</a><a href="#eltable">Element UI 表格为什么卡：一份数据渲染三份 DOM，和 el-table-v2 的解法</a><a href="#chart">10 万+ 数据点曲线图：先减数据，再谈渲染</a><a href="#perf">前端性能优化：先拆 LCP，再对症下药</a><a href="#perf-scenarios">性能场景题：十个场景，同一套打法——先定位，再优化</a><a href="#perf-debug">前端性能排查与优化：先归因，再动手，最后同讲法验收</a><a href="#engines">渲染引擎、JS 引擎与 CPU / GPU：代码最后怎么变成像素</a><a href="#perf-measure">H5 性能采集与聚合：从一次访问算到线上 P75</a><a href="#rn-perf">RN 性能测量：冷启动、内容可见、交互反馈、慢帧</a><a href="#rn-perf-optim">RN 性能优化全景</a><a href="#render-modes">DOM / SVG / Canvas 2D / WebGL：一张图看懂四条渲染路径</a><a href="#canvas-webgl">Canvas 2D 每帧自己画，WebGL 把管线交给 GPU</a><a href="#render-perf">渲染性能优化：先定位瓶颈，再按瓶颈选手段</a><a href="#web-vitals">Google 官方性能指标：Core 只有 3 个，INP 与 RUM 怎么采</a><a href="#page-perf">分析一个页面性能：先定指标和分群，再拿一条样本做归因</a></div></div><div class="toc-group"><span class="toc-label">四 · 构建与工程化</span><div class="toc-links"><a href="#build">Webpack vs Vite + TypeScript 速记</a><a href="#tooling">Webpack / Vite 深挖 + npm 包的导出（exports）</a><a href="#monorepo">npm / pnpm 之争 + Nx vs Turborepo</a><a href="#webpack-flow">Webpack 面经：基本概念 + 完整构建流程</a></div></div><div class="toc-group"><span class="toc-label">五 · 计算机基础与手写题</span><div class="toc-links"><a href="#more">深拷贝 &amp; 设计模式：一页速记</a><a href="#patterns">设计模式实例图鉴：每个模式都落到具体场景里</a><a href="#prep-4">计算机基础：数据结构、算法与手写题</a><a href="#prep-13">Coding 题：四道必练题，带思考过程与验收</a><a href="#js-basics">JS 基础三连</a></div></div><div class="toc-group"><span class="toc-label">六 · 服务端与全栈</span><div class="toc-links"><a href="#fs-map">全栈能力地图：面试官到底在分哪几层考你</a><a href="#fs-node">Node 服务一条链：一个请求在你的服务里怎么被处理干净</a><a href="#fs-deploy">部署与可观测：上线不是结束，是另一条链的开始</a><a href="#tech-platform">实现一个技术中台服务要考虑什么：先服务业务，再谈技术</a><a href="#node-core">Node 核心三件套：模块怎么加载、二进制怎么流、错误怎么收</a><a href="#node-scale">洋葱模型、多进程与 Redis：Node 怎么从一个进程长成一个服务</a><a href="#node-prod">Node 上生产：校验、限流熔断、优雅关闭、日志监控</a><a href="#ssr">服务端渲染过程：从请求到可交互</a><a href="#node-ssr">Node + Express 手写 SSR：没有框架替你做决定，整条链自己接</a><a href="#backend">后端全链路：一个请求在服务端经历什么</a><a href="#api">接口设计：REST、分页、错误码与幂等</a><a href="#db">数据库：索引、事务与表设计（前端要懂的那部分）</a><a href="#cache">缓存三大问题、消息队列与实时通信</a><a href="#next">Next.js：不是新渲染原理，是把渲染策略做成框架约定</a><a href="#nuxt">Nuxt.js：同一套 SSR 思想，换成 Vue + Nitro 来实现</a><a href="#ssr-frameworks">Next vs Nuxt vs 手写 Node：一张表选完 SSR 框架</a><a href="#ssr-decide">SSR 决策、鉴权、限流与 CDN：先画依赖，再谈收益</a><a href="#ssr-from-zero">从 0 把一个页面接入 SSR：先算账，再选形态，最后才写代码</a><a href="#ssr-machines">接入 SSR 涉及什么机器：CSR 只要两类，SSR 要多一层渲染机</a><a href="#ssr-gateway">网关怎么分流 SSR / CSR，服务端三指标与 CLS 怎么算</a></div></div><div class="toc-group"><span class="toc-label">七 · 跨端与样式适配</span><div class="toc-links"><a href="#i18n">国际化 / 本地化：语言是请求级上下文，不是全局变量</a><a href="#rn">跨端总论 + RN 专题：先记一个模型，再看 RN 怎么取舍</a><a href="#rn-ssr">RN 有没有 SSR</a><a href="#rn-hot-update">RN 热更新与多包架构</a><a href="#h5-style">H5 样式适配：先搞清三组数，再谈单位</a><a href="#rn-style">RN 样式适配：Yoga 只算布局，样式没有 CSS 那套</a><a href="#multi-style">H5 多端样式适配：同一份样式描述，多端怎么对得上</a><a href="#mobile-pitfalls">移动端常见坑：十个坑，按“先定位再修”讲</a><a href="#rn-pitfalls">RN 常见坑：十个坑，按“线程 → 列表 → 桥 → 平台”讲</a><a href="#rn-template">DSL 模板在 RN 里落地</a><a href="#responsive">响应式与自适应架构设计：先分清，再定分层</a></div></div><div class="toc-group"><span class="toc-label">八 · 开放问题与系统设计</span><div class="toc-links"><a href="#fs-design">全栈系统设计答题框架：任何题都按这六步走，不慌</a><a href="#prep-1">怎么思考：五套回答框架，全部题目都套它们</a><a href="#prep-14">开放设计题：五道现场题，怎么想</a><a href="#prep-12">生产管理系统：列表、竞态、大数据、版本冲突</a><a href="#dsl-defense">模板为什么用 DSL</a><a href="#editor-arch">可视化编辑器五层架构</a><a href="#editor-extract">编辑器抽象两步走</a><a href="#editor-drag">编辑器拖拽怎么做</a></div></div><div class="toc-group"><span class="toc-label">九 · 项目拆解思路</span><div class="toc-links"><a href="#prep-3">项目深挖：怎么讲才经得起追问</a></div></div><div class="toc-group"><span class="toc-label">十 · 软技能与面试策略</span><div class="toc-links"><a href="#prep-2">自我介绍：两分钟版，只背结构，不背逐字稿</a><a href="#prep-16">HR 常见题与反问清单</a></div></div><div class="toc-group"><span class="toc-label">十一 · AI 与 Agent</span><div class="toc-links"><a href="#ag-map">Agent 面试地图：五层考点，别只停在「会调 API」</a><a href="#ag-design">Agent 系统设计框架：给任何 Agent 题都能套的六个格子</a><a href="#ag-tools">工具调用深挖：Schema、报错、重试，和 MCP 到底何时才需要</a><a href="#ag-prod">评测、成本与安全：Demo 到生产之间隔着这一节</a><a href="#agent">AI Agent 思路：一个带工具的循环，不是一次问答</a><a href="#sse">SSE 流式：单向推送、断线重连与增量渲染</a><a href="#rag">AI 专题：LLM → RAG → Agent → 评测安全，给模型加约束的四层工程</a><a href="#agent-memory">Agent 上下文管理与记忆：模型本身无记忆，记忆是工程外挂</a></div></div></nav></aside>
 <main class="main"><header class="hero" data-hero="frontend">
 <h1>看图记原理，<br>开口不卡壳。</h1>
 <p>一本按主题组织的前端面试知识手册：十一个分类，从 JavaScript 运行机制、框架原理、渲染与性能，一路到服务端与全栈、系统设计、项目拆解与 AI 与 Agent。每节包含图解、完整讲法、追问与易错点，从左侧目录直达。</p>
@@ -445,6 +445,48 @@ table{font-size:12px}
 </div>
 <div class="say"><b>一分钟讲法：</b><p>「我按三派讲：Redux、Vuex、Pinia、Zustand 是单向流，区别在重量——Redux 最重最规范、Zustand 最轻、Vuex 是 Vue2 的单向流、Pinia 是它去掉 mutation 后的继任者；MobX 是响应式，直接改、自动追踪，更新最细但最难溯源；Jotai 这类 Atom 是自底向上拆碎订阅。选型先看框架（Vue 还是 React）、再看状态形状（整树还是碎片）、最后看团队要约束还是要自由。还有一条注意：服务端数据不进这些库，走请求缓存。」</p></div>
 <div class="trap"><strong>追问预警：</strong>「Redux 和 Zustand 原理差在哪？」→ 都是单向流 + selector 订阅，差在 Zustand 不依赖 Context、store 可独立于 React 存在，且放弃了 action 规范换简洁。「Pinia 没有 mutation 怎么保证可追溯？」→ 靠 devtools 的时间线记录每次 action 修改，追溯能力没丢、只是实现从「强制走 mutation」变成「工具记录」。</div>
+</section>
+<section class="card" id="linkage-sub">
+<div class="kicker">框架 · 113 · 联动写在哪、更新细到哪</div><h2>低代码联动写在哪、更新细到哪：三家写法与四种订阅机制</h2>
+<p class="sub">拿页面搭建的一次操作来看：使用者切换分类，商品列表要换数据；随后只有一件商品降价，理想情况下只更新它的价格。前一次变化需要表达业务因果，后一次变化需要控制计算和渲染的范围。即使两次都用同一个 store，这仍是<strong>两个独立的设计决定</strong>。</p>
+<p style="margin:16px 0 8px;font-weight:700;font-size:14px">图 A · 业界把联动写在哪里</p>
+<table>
+<tr><th style="width:22%">需求</th><th>配置作者表达什么</th><th>运行时负责什么</th><th>可核查的样本</th></tr>
+<tr><td>查询结果变化，表格自动换数据</td><td>目标属性从哪里取值</td><td>找到受影响的属性，按依赖顺序求值</td><td>Appsmith：求值器在 Worker 里对比两次 DataTree，维护实体属性之间的依赖和求值顺序</td></tr>
+<tr><td>开启自定义标题，出现标题输入框</td><td>字段依赖、条件以及两种条件结果</td><td>解析字段地址，把结果写到字段模型</td><td>Formily：<code>x-reactions</code> 转成字段 reactions，<code>getDependencies → getDependencyValue → field.query(...).getIn(...)</code></td></tr>
+<tr><td>点击按钮后提交、刷新或打开弹窗</td><td>哪个事件触发哪组动作、目标和参数</td><td>找到动作实现，携带事件上下文执行</td><td>amis：<code>onEvent.click.actions</code>，运行时用 actionType 查注册表</td></tr>
+</table>
+<p>相同分类按钮连续点两次，两个点击都可能有意义；“当前选中分类”却只有一个值。这正是重复刷新适合用动作、选中态适合用绑定的原因。只用广播保存选中态，新挂载的列表还需要额外机制才能拿到当前值。</p>
+<p style="margin:16px 0 8px;font-weight:700;font-size:14px">图 B · 组件内的“细”究竟细到哪一步</p>
+<p>一次更新可以分成四笔成本：通知了多少订阅者，执行了多少次选择器或表达式，哪些组件函数执行了，最后提交了哪些宿主视图修改。前两项可能在 React 开始渲染之前就已发生。最后只改一个价格文本，也可能已经遍历了一屏卡片。</p>
+<table>
+<tr><th style="width:16%">机制</th><th>如何确定谁关心变化</th><th>实际能缩小哪部分工作</th><th>典型失效方式</th></tr>
+<tr><td><strong>字段路径订阅</strong></td><td>表单控件或观察者声明 NamePath</td><td>按字段组织 UI 更新与校验；可把观察者放在局部组件</td><td>表单根节点观察整表，或对大区域设置 shouldUpdate=true</td></tr>
+<tr><td><strong>selector + 结果判等</strong></td><td>每个消费者选择一个值，比较前后结果</td><td>值相同可跳过此次 store 变化引起的组件更新</td><td>返回新对象导致默认严格相等比较失败；昂贵 selector 即使结果相等也可能已经执行</td></tr>
+<tr><td><strong>运行时读取追踪</strong></td><td>observer 记录组件渲染时读过的可观察属性</td><td>某个属性变化时，让读过它的观察者更新</td><td>卡片根一次解构所有字段，观察边界仍是整张卡片</td></tr>
+<tr><td><strong>文本绑定</strong></td><td>渲染器识别直接出现在文本位置的 signal</td><td>在 Preact 支持的写法里可更新文本节点，跳过组件虚拟 DOM diff</td><td>JSX 中提前读取 .value，依赖回到执行读取的组件；RN 需要另外核实宿主能力</td></tr>
+</table>
+<p style="margin:16px 0 8px;font-weight:700;font-size:14px">图 C · React 里的落点：把订阅下沉到价格叶子</p>
+<div class="codeblock"><pre><code>function ProductCard({ id }: { id: string }) {
+  return &lt;article&gt;&lt;ProductImage id={id} /&gt;&lt;Price id={id} /&gt;&lt;/article&gt;
+}
+
+function Price({ id }: { id: string }) {
+  const price = useSelector((state: RootState) =&gt; state.products[id]?.price)
+  return price == null ? null : &lt;span&gt;{price}&lt;/span&gt;
+}</code></pre></div>
+<p>价格变化时，React Redux 可以在选取结果变化的 Price 上安排更新；其他卡片的 selector 仍可能运行。把同一行 <code>useSelector</code> 移回 ProductCard，更新边界就上移了。在一个自定义 Hook 里封装订阅也一样，Hook 属于调用它的组件。给图片加 memo 可以减少父组件更新带来的子树工作，但父组件已经执行。看源码时，关键交接点是 <code>useSyncExternalStoreWithSelector</code> 收到订阅函数、快照读取函数、selector 与相等函数。如果 selector 计算本身成为热点，先从数据布局入手：有序 ID 与按 ID 存储的实体分开，保留未变分支的引用，让价格选择接近一次键查找。</p>
+<p style="margin:16px 0 8px;font-weight:700;font-size:14px">图 D · 上线前最容易漏的三个语义</p>
+<table>
+<tr><th style="width:16%">语义</th><th>漏了会怎样</th><th>怎么定</th></tr>
+<tr><td><strong>初值与隐藏</strong></td><td>切到系统标题后，输入框隐藏、字段是否参与校验、旧值是否提交是三个决定；旧草稿缺少控制字段时，一次打开预览就可能改掉原数据</td><td>允许切回自定义标题时，可保留草稿值，同时由提交映射过滤当前模式无效的字段；旧草稿先按版本补默认值，再运行依赖规则</td></tr>
+<tr><td><strong>循环与中间态</strong></td><td>总价既依赖单价和数量，又能被编辑并回写单价时，直接写两个 watcher 容易互相触发</td><td>先定义本次编辑的权威输入，再在一次事务内推导其他值；对可静态分析的纯绑定，在发布校验时报告循环路径</td></tr>
+<tr><td><strong>行身份与重复实例</strong></td><td>用数组下标当持久订阅键，拖拽排序后相同地址可能指向另一件商品；复制整块模板时，区块内部动作的目标也要跟着映射</td><td>保留稳定行 ID，在移动时更新地址映射；删除行时释放校验、观察者和异步回调；可用“两份相同模板，只操作第二份”验证是否隔离</td></tr>
+</table>
+<p style="margin:16px 0 8px;font-weight:700;font-size:14px">图 E · 把三种机制接成一次真实交互（设计推演）</p>
+<p>设编辑器允许在同一页放两个“分类 + 商品”区块，模板里相同的节点定义会产生两个运行时实例，联动必须能区分它们：使用者选分类 B → 当前区块实例收到选择事件，一次写入分类 B、页码 1（两次分开通知可能请求“新分类 + 旧页码”）；列表观察查询条件，查询键由页面、过滤条件、分类、页码共同决定；请求返回写入对应查询键，快速从 A 切 B、A 后返回也不能覆盖 B；列表消费有序 ID，每张卡片按商品 ID 取数据——只改价格时，商品顺序的引用可保持稳定；卸载或复制区块时释放实例订阅，复制时为内部引用重新分配目标。编辑器要给作者解释一条联动时，最有用的记录是“哪个实例触发了哪个动作、读到哪个查询键、哪些属性因而变化”。</p>
+<div class="say"><b>两分钟讲法：</b><p>「我会拿两个操作说明。切分类时，分类是区块状态，列表把它作为查询输入，查询层处理乱序，模板绑定结果。刷新和弹窗这类一次性行为可以配置成动作。只改价格时，我会追价格在哪里被读取：如果整张卡片读商品对象，卡片就是更新边界；把价格读取放到叶子，可以缩小 React 更新范围。联动写在哪要看三家：Appsmith 是属性绑定加依赖求值，Formily 是字段上的 x-reactions，amis 是事件动作表。订阅细到哪有四种机制：字段路径、selector 加结果判等、运行时读取追踪、文本绑定 signal。上线前最容易漏的是初值与隐藏、循环回写、行身份这三件事——数组下标不能当持久订阅键，排序后会指错商品。」</p></div>
+<div class="trap"><strong>追问预警：</strong>「LowCodeEngine 的联动呢？」→ 使用者切换分类：页面方法 setState 改 categoryId，列表属性表达式得到新的 ID 再换数据；使用者改标题颜色：design 模式下 leafWrapper 监听节点属性变化，可更新自己的 nodeProps，judgeMiniUnitRender 检查能否独立更新，定位不到就回退到容器重绘。但从这条默认路径只能确认页面状态能驱动属性变化，无法推出“写了一条价格表达式，引擎就为它创建独立订阅”——页面重新求值的范围、React 子组件执行范围、最终 DOM 修改范围要分别测。</div>
 </section>
 <div class="cat-divider" id="cat-三"><h2><span class="cat-no">三</span>渲染与性能</h2><p>渲染路径 · 性能指标 · 归因框架 · 虚拟列表 · 大数据渲染</p></div>
 <section class="card" id="vlist">
@@ -769,6 +811,50 @@ export function initPerformanceReporting({ route, release }) {
 </div>
 <div class="say"><b>一分钟讲法：</b><p>「RN 里我先分入口：冷启动看 TTID / TTFD，页内跳转看从原生导航到内容可见。内容可见我不只看数据就绪——数据回来、onLayout、首图 onLoad 都只是代理信号，最终要拿真机录屏校准用户真正看到的那一帧。交互我从原生输入时间算到选中态首次出现的帧，112ms 那个例子就是 JS 回调到提交只看到 32ms，剩下的是排队和绘制。滚动看慢帧率更要看连续慢帧和低端机分布，3% 的总数会掩盖集中卡顿。」</p></div>
 <div class="trap"><strong>追问预警：</strong>「RN 里有没有 LCP / INP / CLS？」→ 没有现成的：那是 Web 指标。RN 要按用户体验目标自定义讲法、写清终点定义版本，并说明线上代理终点与真机校准的差距——能说出这句，比硬套 Web 指标名安全。「RN 有没有 SSR？」→ <strong>没有传统 SSR</strong>：Web SSR 是服务端返回 HTML，RN 首屏是本地包冷启动后第一次渲染，只能讲原生启动屏占位 + 首屏数据图片提前预取、再等 JS 接管，两者不要混讲。</div>
+</section>
+<section class="card" id="rn-perf-optim">
+<div class="kicker">跨端 · 106 · RN 性能优化全景</div><h2>RN 性能优化：先量，再按优先级动手</h2>
+<p class="sub">业界的共识顺序是：<strong>启动用 Hermes + 懒加载 → 新架构去掉桥的序列化 → 列表回收复用 → 动画走原生驱动 → 图片管道 + 预取 → 线上按分位监控 TTI/TTFD/FPS。</strong>先量再动手，别先背百分比——大多数流传的百分比都是厂商在自家 App、单台设备上测的。</p>
+<p style="margin:16px 0 8px;font-weight:700;font-size:14px">图 A · 冷启动：Hermes 与懒加载</p>
+<table>
+<tr><th style="width:18%">手段</th><th>干什么</th><th style="width:34%">注意</th></tr>
+<tr><td><strong>Hermes（0.70 起默认）</strong></td><td>构建期把 JS 预编译成字节码，运行时不解析、按需加载</td><td>没有 JIT：CPU 重型 JS（加解密、大解析）可能比 JSC/V8 慢，这是拿峰值性能换启动速度的取舍</td></tr>
+<tr><td><strong>Hermes V1</strong></td><td>新编译器 + 新虚拟机，0.82 起实验性可选</td><td>Expensify 实测（一个真实复杂 App，RN 0.82 博客）：Total TTI −7.6%（Android 低端机）/ −2.5%（iOS）——数字小、但可信，别报成几十个点</td></tr>
+<tr><td><strong>懒加载 / inline requires</strong></td><td>首屏不用的屏、模块推迟到第一次用时再求值</td><td>省的是求值时间，不是包体积（Metro 原生仍是一个包，没有 Web 那种真分包）；有副作用的模块（全局、监听、polyfill）会被打乱执行顺序，要排除</td></tr>
+<tr><td><strong>SDK 后置 + 瘦根节点</strong></td><td>埋点、广告、鉴权等 SDK 首屏后再初始化；根树先薄</td><td>启动屏要在第一帧真画面出现时就藏，别举着它刷指标</td></tr>
+</table>
+<p style="margin:16px 0 8px;font-weight:700;font-size:14px">图 B · 旧桥 vs 新架构：到底什么变快了、什么没变</p>
+<table>
+<tr><th style="width:14%"> </th><th>旧架构（Bridge）</th><th>新架构（0.76 默认，0.82 唯一）</th></tr>
+<tr><td><strong>调用方式</strong></td><td>异步 + JSON 序列化 + 排队</td><td>JSI 直接调 C++ 对象，同步、无序列化；TurboModule 按需加载，Codegen 按 TS 类型自动生成绑定</td></tr>
+<tr><td><strong>渲染</strong></td><td>UIManager，布局单线程、不能同步读</td><td>Fabric：C++ 共享渲染器，多树并发、可同步读布局；View Flattening 在 iOS 上也自动生效</td></tr>
+<tr><td><strong>没变的东西</strong></td><td colspan="2">JS 本身没变快：JS 线程被业务逻辑、重渲染堵住，新架构救不了；Fabric 画什么取决于 JS 给它什么，慢的 render 函数、超大列表、没 memo 的树，换架构还在</td></tr>
+</table>
+<p style="margin:16px 0 8px;font-weight:700;font-size:14px">图 C · 列表：长列表先换组件，再调参数</p>
+<table>
+<tr><th style="width:14%">组件</th><th>机制</th><th style="width:30%">什么时候用</th></tr>
+<tr><td><strong>ScrollView</strong></td><td>一次全挂载</td><td>只放短而固定的内容；长列表用它会 OOM</td></tr>
+<tr><td><strong>FlatList</strong></td><td>虚拟化：只挂载视口附近窗口，滑出即卸载</td><td>默认选择；调 <code>initialNumToRender / windowSize / getItemLayout</code>，窗口太大费内存、太小出白格</td></tr>
+<tr><td><strong>FlashList</strong></td><td>回收复用：滑出的 cell 换数据复用，不反复卸载挂载</td><td>生产长列表首选；独立测试（2022，Nexus 6，5 次平均）：JS FPS 9.28 → 41.56——旧手机旧版本，方向可信、倍数别直接套现在</td></tr>
+</table>
+<p style="margin:16px 0 8px;font-weight:700;font-size:14px">图 D · 动画、图片与监控：三句收口</p>
+<ul><li><strong>动画：</strong><code>useNativeDriver</code> 只支持 transform / opacity，简单动效够用；手势与复杂动效用 Reanimated（worklet 跑在 UI 线程），但它每帧仍要过 shadow tree，重压下也会掉帧——先量再选。</li>
+<li><strong>图片：</strong>生产默认走 <code>expo-image</code>（iOS SDWebImage + Android Glide，磁盘 + 内存缓存、占位、按尺寸下发）；<code>Image.prefetch</code> 在进屏前进缓存；大图先缩到显示尺寸再解码。Android Glide 磁盘缓存上限约 250MB、LRU，iOS SDWebImage 一周未读清盘——两端规则不同，别按同一套讲。</li>
+<li><strong>监控：</strong>看 TTI/TTFD（用户真正能点能滑的那一刻，要 App 自己发信号），不是首帧；看 JS FPS 和 UI FPS 分开看；线上按 P90 分机型、分冷热启动看，别只看均值。Debug 构建比发布构建慢得多，永远用发布构建量。</li></ul>
+<p style="margin:16px 0 8px;font-weight:700;font-size:14px">图 E · 三个公开案例：导航计时、网络前移与指标起止点</p>
+<ul><li><strong>Shopify 导航计时：</strong>上一屏点击并发起导航时开表，目标屏用测量视图标记渲染阶段，由业务声明何时可交互；带转场的实现还会考虑动画结束。价值在捕获目标组件挂载之前的等待——只从页面 enter 算，宿主准备插件的慢样本会漏掉。</li>
+<li><strong>Meta 网络发起点前移：</strong>原先等目标组件渲染才发起的请求，提前到上一屏点击导航时发起，让网络与转场、页面准备重叠。</li>
+<li><strong>Shopify 官方 App 重访：</strong>缓存先出内容、并行请求新数据；按数据类型定新鲜度——页面标题、页面布局、价格、库存的正确性要求不同。</li></ul>
+<table>
+<tr><th style="width:16%">指标</th><th>起止点</th><th>解释时要检查什么</th></tr>
+<tr><td><strong>App 启动</strong></td><td>首次绘制 TTID / 完整显示 TTFD（reportFullyDrawn）</td><td>标注进程冷暖；RN 到进店才启动的，还要单测首次进店</td></tr>
+<tr><td><strong>页面打开</strong></td><td>上游点击 → 首帧、有效内容、业务可操作分别打点</td><td>首帧可能只有骨架；可操作条件由业务约定</td></tr>
+<tr><td><strong>输入与滚动</strong></td><td>点击到反馈耗时、原生超时帧占比、帧时长分布</td><td>60 Hz 约 16.7 ms，120 Hz 约 8.3 ms；JS 定时器延迟只是 JS 忙的线索</td></tr>
+<tr><td><strong>网络与素材</strong></td><td>请求开始、回包、数据处理、首次消费</td><td>请求快但发起晚仍拖慢页面；图片 onLoad 与合成上屏之间可能有间隔</td></tr>
+<tr><td><strong>内存与稳定性</strong></td><td>重复进出后的进程占用、稳定后的基线</td><td>峰值与泄漏含义不同；JS 对象释放后，图片、原生视图仍可能占内存</td></tr>
+</table>
+<div class="say"><b>两分钟讲法：</b><p>「RN 性能我按优先级讲：启动先用 Hermes 字节码加懒加载，JS 线程和桥那层靠新架构 JSI、TurboModules、Fabric 去掉序列化，列表用 FlashList 回收复用，动画尽量走原生驱动，图片用 expo-image 那套管道加预取和按尺寸下发，最后用 TTI、TTFD、FPS 这些线上指标按分位监控。数字我只报两个有出处的：Hermes V1 在 Expensify 上，总 TTI 降了 7.6%（Android 低端机）和 2.5%（iOS）；独立测试里 FlashList 对 FlatList，JS FPS 从 9.28 升到 41.56，是 2022 年 Nexus 6 上 5 次平均的结果，别直接当成现在新手机上的倍数。」</p></div>
+<div class="trap"><strong>追问预警：</strong>「新架构是不是什么都快了？」→ 不是：它去掉的是调用与布局的开销，JS 慢、render 慢、列表没回收，换架构还在。「FlashList 快 5 到 10 倍？」→ 厂商百分比只在自家 App 与单台设备上成立，引用时要带设备、版本与方法；报上面那组独立测试的数加限定才安全。</div>
 </section>
 <section class="card" id="render-modes">
 <div class="kicker">渲染 · 52 · 图形渲染总览 ★</div><h2>DOM / SVG / Canvas 2D / WebGL：一张图看懂四条渲染路径</h2>
@@ -1173,6 +1259,26 @@ export function initPerformanceReporting({ route, release }) {
 <p style="margin:16px 0 8px;font-weight:700;font-size:14px">图 F · 常见追问，先准备好答案</p>
 <ul><li><strong>“Loader 和 Plugin 的区别？”</strong>——Loader 是文件级转换器，只管单个文件怎么变成 JS 模块；Plugin 是流程级扩展，通过钩子介入整个构建生命周期。写 Loader 是写一个纯函数，写 Plugin 是写一个带 apply 方法的对象。</li><li><strong>“Webpack 为什么慢，怎么优化？”</strong>——慢在两处：建依赖图要解析大量文件的 AST，Loader 要逐个转换。优化按收益排：持久化缓存（Webpack 5 默认开）、用 esbuild / swc 替代 babel-loader 和 ts-loader、<code>thread-loader</code> 并行跑 Loader、缩小 resolve 和 Loader 的匹配范围（<code>include / exclude</code>）、按需引入、DLL 早已过时别再提。开发期慢就上 Vite，见 21 节。</li><li><strong>“HMR 是怎么工作的？”</strong>——改文件 → 重新编译受影响模块 → 经 WebSocket 推给浏览器 → 运行时用新模块替换旧模块并保留状态，替换失败才整页刷新。</li><li><strong>“代码分割怎么做？”</strong>——三入口：动态 <code>import()</code> 按路由拆、第三方库单独 vendor chunk、公共模块抽取；目标是首屏只下首屏的，和 contenthash 缓存策略配合。</li><li><strong>“Webpack 5 有什么新东西？”</strong>——持久化缓存、Module Federation（微前端共享依赖）、更好的 Tree Shaking、移除了 Node polyfill（要自己配）。</li></ul>
 <div class="say"><b>两分钟讲法：</b><p>「Webpack 本质上就是从入口出发，把所有依赖画成一张图，再按图打包。流程六步：初始化读配置、建 Compiler、注册 Plugin；编译入口，新建 Compilation；建依赖图，resolve 找文件，acorn 解析 AST 找 import 和 require，递归处理每个依赖；Loader 转换，非 JS 文件按规则链式转换，从右往左跑；分块优化，按依赖图切 Chunk，Tree Shaking 删未用导出，压缩；输出，按 contenthash 写文件。Loader 和 Plugin 的区别是 Loader 管单个文件怎么变成 JS 模块，Plugin 靠 Tapable 钩子介入整个构建流程，写 Plugin 就是写一个带 apply 方法的对象。慢在解析 AST 和 Loader 转换，优化是持久化缓存、esbuild 替代 babel、并行 Loader、缩小匹配范围。」</p></div>
+
+<p style="margin:16px 0 8px;font-weight:700;font-size:14px">补一课（官方文档《Under The Hood》）：两张图、两个阶段、六个名词</p>
+<p>模块图与 chunk 图是两张图：ModuleGraph 的节点是 Module（一个文件）、边是 Dependency（一次 import，谁引用谁）；ChunkGraph 的节点是 Chunk，管哪些模块一起加载、一起生成代码。一个 entry 建一个 chunk group，默认名 main。</p>
+<table>
+<tr><th style="width:12%">阶段</th><th>干什么</th><th>关键钩子</th></tr>
+<tr><td><strong>make</strong></td><td>建模块图：entry 交 module factory 解析请求成文件、建 Module，loader 跑源码、再解析新依赖递归，直到 finishModules 即整张图第一次完整</td><td>addEntry → resolve → buildModule → succeedModule；finishModules</td></tr>
+<tr><td><strong>seal</strong></td><td>把图变输出：模块分进 chunk、chunk 图优化、分 id、算 hash、生成代码，只有这时才有 asset；processAssets 在这里做，别等 emit</td><td>optimizeChunks → moduleIds → chunkIds → codeGeneration → processAssets → afterSeal</td></tr>
+<tr><td><strong>emit</strong></td><td>写盘：asset 变成文件</td><td>emit → assetEmitted → afterEmit，然后 done</td></tr>
+</table>
+<table>
+<tr><th style="width:16%">名词</th><th>是什么（main.js 静态引 a、动态引 b）</th></tr>
+<tr><td><strong>Dependency</strong></td><td>import 那句话本身：一条边，含请求、发起方、静态 / 动态</td></tr>
+<tr><td><strong>Module</strong></td><td>一个文件作为构建单元，模块图的节点</td></tr>
+<tr><td><strong>ModuleFactory</strong></td><td>按 Dependency 的请求造出 Module（NormalModuleFactory）</td></tr>
+<tr><td><strong>Chunk</strong></td><td>构建时分组：initial 与 non-initial；动态 import / SplitChunks 产生后者，默认用 id 当文件名，webpackChunkName 注释可起名</td></tr>
+<tr><td><strong>ChunkGroup</strong></td><td>入口的一组 chunk；main 这一个 entry 就是一个 chunk group，默认名 main</td></tr>
+<tr><td><strong>Asset</strong></td><td>输出文件：seal 生成代码后才有；一个 entry chunk 可对应 JS + 抽出的 CSS 两个产物，不能按磁盘文件数倒推 chunk 数</td></tr>
+</table>
+<p><strong>钩子速查：</strong>改解析 → <code>normalModuleFactory</code>；模块建完想读 → <code>succeedModule</code>；整张图齐了 → <code>finishModules</code>；改模块怎么分 chunk → <code>optimizeChunks</code>；增删改产物 → <code>processAssets</code>（注意分 stage）；只读最终结果 → <code>done</code>。compiler 钩子标阶段本身，compilation 钩子管 make 和 seal 里面。</p>
+<div class="say"><b>60 秒口述版：</b><p>「入口 main.js 静态引 a、动态引 b。make 阶段先建模块图：entry 交给 factory 解析成文件、建 Module，loader 跑完源码再解析出新依赖，递归直到图完整。seal 阶段再把图变成输出：模块分进 chunk，chunk 图优化，分配 id、算 hash、生成代码，这时才有 asset，最后 emit 写盘。chunk 和文件不是一回事，一个 entry chunk 可以对应 JS 加抽出的 CSS 两个产物；动态 import 的 b 会单独成一个 non-initial chunk，默认用 id 当文件名，加 webpackChunkName 注释才能给它起名。」</p></div>
 </section>
 <div class="cat-divider" id="cat-五"><h2><span class="cat-no">五</span>计算机基础与手写题</h2><p>深拷贝 · 设计模式 · 手写题清单</p></div>
 <section class="card" id="more">
@@ -1317,6 +1423,50 @@ for (const step of PIPELINE) data = step(data); // 顺序固定，单步可换�
 <p><strong>怎么想</strong>：请求发出顺序 ≠ 响应到达顺序，所以不能“谁先回来就显示谁”，只能“谁最新发出就显示谁”。讲清为什么序号比 AbortController 更通用。</p>
 <h3 style="margin:18px 0 8px;font-size:16px">13.5 换题备用（各 10-15 分钟轮换）</h3>
 <p>深拷贝（WeakMap 防循环）、Promise.all、防抖 / 节流、扁平数组转树、发布订阅（附与观察者区别）、两数之和 / 滑动窗口 / 链表反转 / 二分、CSS 三栏与 1px 与居中、防抖搜索框类小组件、事件循环与 this 输出题。训练时用没见过的数据打乱顺序，防止背样例。</p>
+</section>
+<section class="card" id="js-basics">
+<div class="kicker">基础 · 114 · JS 基础三连</div><h2>JS 基础三连：七种原始类型、Number 与原型链查找</h2>
+<p class="sub">面试官连续把问题缩小：先列举 JS 原始类型，再判断一个值是否为原始值，最后沿原型链找属性。这一段考的不是背诵，是<strong>能不能在提示后三分钟内组织成能运行的判断</strong>。目标是：15 秒列全七类，30 秒准确解释 Number，3 分钟写完 findProperty。</p>
+<p style="margin:16px 0 8px;font-weight:700;font-size:14px">图 A · 七种原始类型：15 秒内说全</p>
+<p>七种是 <strong>undefined、null、boolean、string、symbol、number、bigint</strong>。按值的例子记就是 undefined、null、true、'a'、Symbol()、1、1n。函数、数组、包装对象都属于对象。不用背固定顺序；用两个空值、一个真假值、字符串和符号、两种数值来回忆。BigInt 的正式名称和用途要能说出来：<code>1n</code> 这种带 n 后缀的字面量，用于超过 Number 安全整数范围的大整数精确运算，别说“不常用”就含糊过去。</p>
+<p style="margin:16px 0 8px;font-weight:700;font-size:14px">图 B · Number 是什么格式：先排除整数模型</p>
+<p>JS Number 的语言语义是 <strong>IEEE 754 双精度二进制浮点，64 位，1 位符号、11 位指数、52 位显式小数部分</strong>。普通整数和小数同属 Number。安全整数范围是正负（2 的 53 次方减 1），这是连续整数能可靠区分的范围；数值本身可以大得多。即便忘了位数，也可以先用 1.5 排除整数模型：定点还是浮点，1.5 能不能存就是答案。别说“取决于机器 32/64 位”，也别给 32 位整数范围。用三个例子自测：1.5 能否存、0.1 能否精确存、超过安全范围后相邻整数是否总能区分。</p>
+<p style="margin:16px 0 8px;font-weight:700;font-size:14px">图 C · 如何判断任意值是否为原始值：按对象这一侧来排除</p>
+<div class="codeblock"><pre><code>function isPrimitive(value) {
+  return value === null ||
+    (typeof value !== 'object' && typeof value !== 'function')
+}
+
+// 原始值装箱后与原值不同，对象经 Object 转换仍是自身
+function isPrimitiveByBoxing(value) {
+  return Object(value) !== value
+}</code></pre></div>
+<p>第一反应 typeof 是对的，但中途容易转向 instanceof，又记起 null 特例，还漏了函数。最有效的自救是拿一个函数代进去算：“我试四个值。1 应该是真，null 也是真，{} 是假，函数也是假。刚才漏了函数，我补一个判断。”写完立刻口测 null、函数、包装对象和 Symbol。若题目严格覆盖浏览器历史特例 document.all，可用第二种判断。</p>
+<p style="margin:16px 0 8px;font-weight:700;font-size:14px">图 D · findProperty：每一轮只做两件事，查这一层，或移动到上一层</p>
+<p>先确认返回约定：命中返回拥有这个 key 的对象，没找到返回 null，这样也能区分属性存在但值为 undefined。</p>
+<div class="codeblock"><pre><code>function findProperty(object, key) {
+  let current = object
+  while (current !== null) {
+    if (Object.hasOwn(current, key)) return current
+    current = Object.getPrototypeOf(current)
+  }
+  return null
+}
+
+const key = Symbol('price')
+const parent = { [key]: 0, title: '原型上的标题' }
+const child = Object.create(parent)
+child.title = undefined
+
+console.assert(findProperty(child, key) === parent)
+console.assert(findProperty(child, 'title') === child)
+console.assert(findProperty(child, 'missing') === null)
+console.assert(findProperty(Object.create(null), 'toString') === null)</code></pre></div>
+<p>约定输入为普通对象或 null。Object.hasOwn 与 Object.getPrototypeOf 都是静态方法，接收目标对象；旧环境可用 <code>Object.prototype.hasOwnProperty.call(current, key)</code>。直接 <code>current.hasOwnProperty(key)</code> 对空原型对象或同名属性不可靠。in 会把整条链一起查完，无法告诉你具体哪层命中。练习标准是关补全三分钟写完，并主动测继承、遮蔽、未命中三种情况。</p>
+<p style="margin:16px 0 8px;font-weight:700;font-size:14px">图 E · 原型链怎么运作：最后追溯到哪、为什么停</p>
+<p>对普通对象读 <code>obj.x</code>，先找自身属性；没有就沿内部原型找，直到找到或到 null。继承意味着能沿链查到，属性仍属于定义它的那一层。普通构造函数创建的实例，通常满足 <code>Object.getPrototypeOf(instance) === Constructor.prototype</code>。普通对象字面量通常先到 Object.prototype，再到 null，算法遇到 null 就停。但对象也可以直接以 null 为原型，例如 <code>const dict = Object.create(null)</code>——所以所有原型链的终止条件都可以写成 <code>current === null</code>。别把 Object.prototype 和 null 当成所有对象都必经的两站；被问例外时，给出构造例子，而不是猜 Function。</p>
+<div class="say"><b>两分钟讲法：</b><p>「七种原始类型是 undefined、null、boolean、string、symbol、number、bigint，函数、数组、包装对象都属于对象。Number 是 IEEE 754 双精度浮点，64 位，安全整数是正负 2 的 53 次方减 1。判断原始值我按对象这一侧排除：null 单独返回真，函数的 typeof 是 function，也属于对象。找属性在哪一层，我先定返回约定——命中返回拥有这个 key 的对象，没找到返回 null；每一轮只做两件事，查这一层有没有，没有就沿 Object.getPrototypeOf 移到上一层，直到 null 停下。Object.hasOwn 与 Object.getPrototypeOf 都是静态方法；in 会把整条链一起查完，说不出具体哪层命中。」</p></div>
+<div class="trap"><strong>追问预警：</strong>「为什么不用 hasOwnProperty 直接调？」→ 空原型对象没有这个方法，同名属性会遮蔽它，用 Object.hasOwn 或 call 形式才稳。「普通对象一定经过 Object.prototype 吗？」→ 不一定，Object.create(null) 的原型直接就是 null，终止条件统一写 current === null 就行。</div>
 </section>
 <div class="cat-divider" id="cat-六"><h2><span class="cat-no">六</span>服务端与全栈</h2><p>Node · 后端全链路 · 接口 · 数据库 · 缓存 · SSR · 部署</p></div>
 <section class="card" id="fs-map">
@@ -1607,6 +1757,80 @@ for (const step of PIPELINE) data = step(data); // 顺序固定，单步可换�
 <div class="say"><b>一分钟讲法（照这个顺序）：</b><p>「RN 按原理讲。架构上旧版是 JS 线程算逻辑、经 Bridge 异步 JSON 过桥、Shadow 线程算布局、UI 线程画原生组件，所以瓶颈归结为过桥太频和 JS 线程太忙；新架构用 JSI 同步直调、Fabric 新渲染器、TurboModules 按需加载，动的是通信方式。首屏没有 SSR 一说，是冷启动：我会按容器启动屏、引擎初始化、bundle 加载、首屏取数、首帧渲染五段拆，打法是启动屏占位、首屏数据和图片提前预取、减首屏渲染量、分包懒加载——和 Web 侧拆 LCP 是同一套分段定位方法。选型上 RN 适合 React 栈的内容型 App，重动画深原生就该考虑 Flutter 或原生。」</p></div>
 <div class="trap"><strong>收尾提醒（三个雷）：</strong>① 别说「RN 也有 SSR」——RN 首屏是本地包冷启动，没有服务端返回 HTML 这一步；② 预取、Hermes、分包要讲清机制与验证方法</div>
 </section>
+<section class="card" id="rn-ssr">
+<div class="kicker">跨端 · 105 · RN 有没有 SSR</div><h2>RN 有没有 SSR：原生没有，Web 有，但有限</h2>
+<p class="sub">先给一句话答案：<strong>原生 iOS / Android 没有 SSR；React Native Web / Expo Web 那边才有 SSR，而且有限。</strong>面试官问这题，想听的是你分不分得清“服务端返回什么、客户端接管什么”，不是背一个有或没有。</p>
+<p style="margin:16px 0 8px;font-weight:700;font-size:14px">图 A · 服务端返回什么：原生 vs Web，一张表分清</p>
+<table>
+<tr><th style="width:16%"> </th><th>原生 App（iOS / Android）</th><th>Web 目标（RNW / Expo Web）</th></tr>
+<tr><td><strong>服务端返回</strong></td><td>JSON 数据（接口）；可选下发一个新 JS 包（OTA）</td><td>完整 HTML 文档：SSR 出的 HTML + 样式 + 客户端 JS 包</td></tr>
+<tr><td><strong>首屏怎么来</strong></td><td>本地包冷启动：Hermes 跑本地字节码 → Fabric 画原生视图</td><td>服务端 HTML 先画出来，客户端 JS 再 hydration 接管</td></tr>
+<tr><td><strong>有没有 hydration</strong></td><td><strong>没有</strong>——没有 HTML、没有 DOM，没东西可接管</td><td>有——Expo 的 <code>dist/client</code> 就是“给客户端 hydration 用的包”</td></tr>
+<tr><td><strong>为什么结构上就没有</strong></td><td>没有浏览器、没有 HTTP 文档请求，导航是进程内完成的</td><td>走的就是普通 React DOM SSR：<code>AppRegistry + ReactDOMServer.renderToString</code></td></tr>
+</table>
+<p style="margin:16px 0 8px;font-weight:700;font-size:14px">图 B · Web 那边的三个口子与限制</p>
+<ul><li><strong>React Native Web：</strong><code>AppRegistry.getApplication</code> 拿 element 和样式，<code>ReactDOMServer</code> 渲染成 HTML，官方文档明确支持 SSR 到 HTML。</li>
+<li><strong>Expo Router（SDK 58+ 稳定）：</strong><code>web.output: "server"</code> 是真 SSR（每次请求动态生成 HTML），<code>"static"</code> 是构建期预渲染，<code>"single"</code> 是纯客户端 SPA；一个项目只能选一种，不能混用。</li>
+<li><strong>限制要先说：</strong>React Navigation 官方提醒 SSR 支持“目前有限”——缺媒体查询这类 API，很多第三方库在服务端跑不起来；Expo SSR 应用不能部署到 GitHub Pages 这类纯静态托管。</li></ul>
+<p style="margin:16px 0 8px;font-weight:700;font-size:14px">图 C · 原生最接近 SSR 的五种做法——都不是 SSR，别说混</p>
+<table>
+<tr><th style="width:16%">做法</th><th>是什么</th><th style="width:30%">取舍 / 翻车点</th></tr>
+<tr><td><strong>启动屏 + 骨架</strong></td><td>系统启动屏先出，骨架 mimics 布局，等数据来</td><td>只是“看起来快”：一直举着启动屏会把首帧指标刷好看、用户实际还不能用，要用 TTI/TTFD 而不是首帧来验收</td></tr>
+<tr><td><strong>预取 + 缓存先渲染</strong></td><td>跳转前并行取数据、<code>Image.prefetch</code> 预取图，先画缓存再刷新</td><td>这是原生版“数据在首屏之前就绪”，但数据是客户端自己取的，不是服务端渲染的</td></tr>
+<tr><td><strong>服务端驱动 UI</strong></td><td>服务端发 JSON 结构，客户端用已装好的组件渲染（如 Yandex DivKit）</td><td>发的是数据不是代码也不是 HTML；新组件类型仍要发版，还要做版本与 schema 校验</td></tr>
+<tr><td><strong>OTA 热更新</strong></td><td>下发新 JS 包，下次启动换包（Expo EAS Update 是当前主流路径）</td><td>只能改 JS 和资源，改不了原生代码；CodePush 已于 2025-03-31 退役；苹果规则是不允许用它上新功能，只能修 bug / 提性能，坏包 + 版本不匹配会启动崩溃，要做运行时版本门禁与灰度回滚</td></tr>
+<tr><td><strong>预热</strong></td><td>系统级进程预热；应用内等价做法是启动屏期间暖 JS 运行时、首屏后再初始化非关键 SDK</td><td>不能依赖：iOS/Android 归因口径不同，跨端冷启动数字别直接比</td></tr>
+</table>
+<div class="say"><b>两分钟讲法：</b><p>「RN 原生没有 SSR：没有服务端、没有 HTML、没有 hydration，装好的是原生二进制加本地 Hermes 字节码包，启动加载本地包、Fabric 画原生视图，服务端只返回 JSON 数据，或者下发一个新的 JS 包。Web 那边才有 SSR，React Native Web 用 AppRegistry 加 ReactDOMServer 把页面渲染成 HTML 再 hydration，Expo Router 在 SDK 58 之后把 web.output: server 做成了稳定配置，但 React Navigation 也提醒 SSR 支持目前有限，媒体查询这类 API 缺失，很多第三方库在服务端跑不起来。原生最接近 SSR 的都不是 SSR：启动屏加骨架、数据图片提前预取、服务端驱动 UI、OTA 热更新——热更新也只能改 JS 和资源，改不了原生代码。」</p></div>
+<div class="trap"><strong>追问预警：</strong>「RN 也有服务端渲染？」→ 先分清概念：原生 SSR、Web SSR、服务端驱动 UI 是三个不同概念，面试按返回物（HTML 还是 JSON）分开讲，别把 Web SSR 或服务端驱动 UI 误说成原生 SSR。</div>
+</section>
+<section class="card" id="rn-hot-update">
+<div class="kicker">跨端 · 109 · RN 热更新与多包架构</div><h2>RN 热更新与多包架构：同步、生效、版本判断是三件事</h2>
+<p class="sub">业务页面在主 App 里运行，RN 侧按独立业务包构建，走自有工具链与 JS SDK。跟更新有关的动作要拆开看：<strong>同步 bundle、让新代码接管、判断当前跑的是哪个版本，是三个可分别观测的事件。</strong>只看发布平台上的“最新版本”，回答不了后两个。</p>
+<p style="margin:16px 0 8px;font-weight:700;font-size:14px">图 A · 分层架构：两条路径共用一个宿主</p>
+<div class="flow">
+<div class="node plain"><b>原生宿主</b><small>导航栈与 RN 容器<br>准备运行环境与可用插件</small></div><div class="arrow">→</div>
+<div class="node blue"><b>RN 运行时</b><small>执行业务插件入口<br>Hermes 跑本地字节码</small></div><div class="arrow">→</div>
+<div class="node teal"><b>页面注册</b><small>PageContainer → AppRegistry<br>绑定路由、预取、reducer</small></div><div class="arrow">→</div>
+<div class="node amber"><b>页面实例</b><small>rootTag + 页面参数<br>React 组件树</small></div><div class="arrow">→</div>
+<div class="node green"><b>渲染器</b><small>旧架构 Paper<br>新架构 Fabric</small></div><div class="arrow">→</div>
+<div class="node rose"><b>Native View</b><small>原生视图布局与显示</small></div>
+</div>
+<p>另一条是能力调用路径：JS SDK（BundleManager）→ JS 与原生调用边界（旧 Bridge / 新 JSI 绑定）→ Native Module（宿主包管理模块）→ 宿主包管理能力（同步、加载、重载）。页面路径从点击进店到原生视图显示；能力调用路径从 JS 跨到原生。两条路径共用宿主。</p>
+<p style="margin:16px 0 8px;font-weight:700;font-size:14px">图 B · 热更新的两步：同步和生效</p>
+<table>
+<tr><th style="width:18%">动作</th><th>是什么</th><th>翻车点</th></tr>
+<tr><td><strong>sync 同步</strong></td><td>SDK 的 <code>sync(params)</code> 调用原生同步接口，返回值区分失败（0）、成功但没有变更（1）、成功且有变更（2）</td><td>sync 是宿主提供的更新能力，每次进店是否调用它取决于宿主策略；业务源码里未必有直接调用</td></tr>
+<tr><td><strong>reload 生效</strong></td><td><code>reload({ isForced: false })</code> 仅在有待生效更新时重载；传 <code>true</code> 可强制重载</td><td>用户正在滑动商品时强制重载会打断交互；延后生效则同一时刻的设备运行不同版本</td></tr>
+</table>
+<p>假设用户已经在业务页面滑动商品，此时同步发现了新包。同步结果描述的是包的变化，用户眼前的 React 树、页面栈和滚动位置则属于正在运行的实例。要让新实现接管，仍取决于宿主何时加载新代码。</p>
+<p style="margin:16px 0 8px;font-weight:700;font-size:14px">图 C · 新旧架构都有 Native Module</p>
+<table>
+<tr><th style="width:16%"> </th><th>旧架构</th><th>新架构</th></tr>
+<tr><td><strong>调用</strong></td><td>NativeModules + Bridge，异步 + JSON 序列化 + 排队</td><td>TurboModule：声明 TS / Flow 规范，Codegen 生成绑定接口，通过 JSI 接入运行时，可按接口设计返回同步结果或 Promise</td></tr>
+<tr><td><strong>渲染</strong></td><td>Paper：UIManager，布局单线程、不能同步读</td><td>Fabric：C++ 共享渲染器，多树并发、可同步读布局</td></tr>
+<tr><td><strong>注意</strong></td><td colspan="2">Paper 和 Fabric 属于 UI 渲染路径；仅凭 JS 侧的 NativeModules 写法，无法确定某个客户端采用传统 Bridge、新架构互操作层还是已迁移的实现——具体构建待核实</td></tr>
+</table>
+<p style="margin:16px 0 8px;font-weight:700;font-size:14px">图 D · 版本到底在哪里判断：三个问题分开问</p>
+<table>
+<tr><th style="width:22%">问题</th><th>谁负责、靠什么判断</th></tr>
+<tr><td><strong>该下发哪个包？</strong></td><td>平台和原生宿主的职责：设备平台、运行时及已有原生能力要与候选包相容；生产版本映射表、比较算法与拉取时机待核实</td></tr>
+<tr><td><strong>当前 JS 里有没有这个包？</strong></td><td>用 SDK 的插件状态查询接口查已登记的内存记录，读其中的插件版本号 pv；前者只能回答加载状态，业务用它跳过重复预载</td></tr>
+<tr><td><strong>加载组合有没有异常？</strong></td><td>按双连字符前的主插件名分组，比较同组已加载 bundle 的 pv；若 rv（集中式包发布版本）存在，还会与 SDK 所见的 PACKAGE_VERSION 比较并记录不匹配；sh 是还原错误堆栈用的 source map 哈希</td></tr>
+</table>
+<p style="margin:16px 0 8px;font-weight:700;font-size:14px">图 E · “冷更新”有歧义，先确认对方说的是交付物还是生效时机</p>
+<table>
+<tr><th style="width:30%">情形</th><th>设备收到什么</th><th>用户何时看到变化</th></tr>
+<tr><td>修改 JS 商品卡布局，沿用宿主已有能力</td><td>与该宿主兼容的业务 bundle，可以走 OTA</td><td>新包被选中并加载后</td></tr>
+<tr><td>视频需要新增原生解码能力或修改权限声明</td><td>含新原生实现或声明的 App 安装包</td><td>用户安装新版本，且业务使用新能力后</td></tr>
+<tr><td>后台已同步新 bundle，约定下次冷启动加载</td><td>交付物仍是业务 bundle</td><td>下次冷启动时；无需为此安装新版 App</td></tr>
+</table>
+<p>面试中直接说“原生整包升级”或“OTA 下载后下次冷启动生效”，这两个短语消除了歧义。能独立发业务包的前提是旧宿主已经提供它需要的能力；如果要加原生模块，就需要新版 App，还要考虑旧用户继续使用页面的路径。</p>
+<p style="margin:16px 0 8px;font-weight:700;font-size:14px">图 F · 多 bundle 如何影响首屏：预载也要排优先级</p>
+<p>商品卡和购物车面板可以按实验配置提前执行懒加载：先从 ComponentManager 同步取已注册模块，取不到才走异步接口。方向相反的例子是优惠券：下游页面依赖，等页面首屏完成、配置延时和交互结束后再预载。提前加载减少后续等待，也可能挤占首屏资源，依赖被使用的时间决定了调度位置。业务在配置允许且接口存在时优先选 <code>preloadBundle</code>，目标是只加载当前运行时版本所需的包；旧路径保留 <code>loadBundles</code>。这能解释性能优化的动机，不能据此还原发布平台如何为每台设备计算新版本。</p>
+<div class="say"><b>两分钟讲法：</b><p>「我们的业务页面在主 App 里运行，RN 侧按独立业务包构建，走自有的 SDK。跟更新有关的动作要拆开看：SDK 的 sync 让宿主同步 bundle，什么时候让新代码接管是另一个决定。页面里还有预加载，比如首屏可能用的视频卡提前准备，优惠券包等页面首屏完成、交互结束再加载。那部分解决打开速度。能独立发业务包的前提是旧宿主已经提供它需要的能力；如果要加原生模块，就需要新版 App，还要考虑旧用户继续使用页面的路径。排查发版故障先分清三个问题：设备是否同步到了更新、当前实例实际运行哪个包、该宿主是否提供视频卡需要的原生能力——只看发布平台上的最新版本回答不了后两项。」</p></div>
+<div class="trap"><strong>追问预警：</strong>「项目用了 Expo 吗？」→ 按证据答：业务链路走自有工具链，业务依赖与构建入口均未见 Expo 或 EAS Update 接入证据；结论限定在业务链路，整个 App 的原生依赖需从客户端工程核实。Expo 的 runtimeVersion 是 Expo 的兼容契约，SDK 记录的 pv 是加载后的插件版本，两个字段不能等同。「生产投放怎么做的？」→ 别编：生产哪一个任务触发打包、选哪些 App 版本和人群、默认放量节奏、失败回退顺序，均为待核实，从原生实现和发版记录补证。</div>
+</section>
 <section class="card" id="h5-style">
 <div class="kicker">样式适配 · 96 · H5 样式适配 ★</div><h2>H5 样式适配：先搞清三组数，再谈单位</h2>
 <p class="sub">面试官问 H5 适配，不是问你会不会写 <code>rem</code>，是问你知不知道<strong>屏幕、视口、像素</strong>这三组数是怎么换算的。先讲清这三组数，单位选择自然就对了。</p>
@@ -1736,6 +1960,53 @@ for (const step of PIPELINE) data = step(data); // 顺序固定，单步可换�
 <div class="trap"><strong>注意：</strong>RN 没有传统 SSR，首屏按“原生启动屏占位 + 首屏数据与图片提前预取、等 JS 接管”这条链路讲；原生层实现细节随版本变化，答到原理层即可，不凭印象编源码细节。</div>
 <div class="say"><b>一分钟讲法：</b><p>「RN 的坑大多是 JS 和原生是两个世界。先定三条线程：JS 线程算渲染和业务，Shadow 线程 Yoga 算布局，UI 主线程画原生视图，哪条堵了就卡哪。列表坑是 FlatList 没给 key 和 getItemLayout、Cell 复用后内容和曝光没清干净；桥坑是过桥太频和 Hermes 不支持 eval；平台坑是阴影圆角两端不一致、Dimensions 写死不更新；首屏坑是冷启动慢，要原生启动屏占位加预取，别讲成 SSR。」</p></div>
 </section>
+<section class="card" id="rn-template">
+<div class="kicker">跨端 · 107 · DSL 模板在 RN 里落地</div><h2>DSL 模板在 RN 里怎么落地：样式白名单、375 缩放与渐变包装</h2>
+<p class="sub">模板不是把 Web HTML/CSS 直接丢给 React Native。链路是六层：<strong>协议同构 + Parser 共享 + Renderer/Adapter 分层</strong>——同一份 JSON DSL，Web 和 RN 各自的 Renderer 消费，样式不能按完整 CSS 处理，要过白名单、缩放与组件包装三道关。</p>
+<p style="margin:16px 0 8px;font-weight:700;font-size:14px">图 A · 从设计稿到真机的六层链路</p>
+<div class="flow">
+<div class="node plain"><b>① 生产层</b><small>Figma / 模板编辑器<br>生成 JSON DSL</small></div><div class="arrow">→</div>
+<div class="node blue"><b>② 校验层</b><small>JSON Schema + AJV<br>节点与 RN Style 校验</small></div><div class="arrow">→</div>
+<div class="node teal"><b>③ 模板语义层</b><small>模板解析器<br>each / show / 表达式</small></div><div class="arrow">→</div>
+<div class="node amber"><b>④ 组件注册层</b><small>基础节点 → View/Text/Image<br>业务节点 → 商品/券/倒计时</small></div><div class="arrow">→</div>
+<div class="node green"><b>⑤ 样式适配层</b><small>样式转换器<br>白名单 + 375 缩放</small></div><div class="arrow">→</div>
+<div class="node rose"><b>⑥ 运行时增强</b><small>导航、点击、曝光埋点<br>横向虚拟列表、错误兜底</small></div>
+</div>
+<p style="margin:16px 0 8px;font-weight:700;font-size:14px">图 B · 白名单实测：不是所有 CSS 都能进 RN</p>
+<p>样式先转 camelCase，再按白名单筛选——白名单外的一律丢弃，是受控 CSS-like 子集，不是完整 CSS 兼容层。直接调用转换函数实测（参考宽 450、像素比 2）：</p>
+<table>
+<tr><th style="width:30%">模板输入</th><th>实际输出</th><th>排错时先查什么</th></tr>
+<tr><td><code>display:none、gap:8px、flex:1、whiteSpace:nowrap</code> 同时传</td><td>空对象</td><td>物料依赖其中任何一个字段，先查过滤后的对象</td></tr>
+<tr><td><code>width:100px、height:50%、fontSize:14px、lineHeight:20px、padding:4px 8px</code></td><td>宽 120、高 50%、字号 14、行高 24、上下内边距 5、左右 9.5</td><td>同一节点同时有等比换算、像素取整和原值保留</td></tr>
+<tr><td><code>translateX(10px) rotate(10deg)</code></td><td>变换数组依次为 rotate 10deg、translateX 12</td><td>组合变换既要看单位，也要看运算顺序</td></tr>
+<tr><td><code>boxShadow: 1px 2px 3px #000</code></td><td>偏移 1、2，半径 3，颜色 #000，不透明度 1</td><td>这些字段没乘缩放系数，也没有得到 elevation</td></tr>
+<tr><td><code>textOverflow: clip、lineClamp: 2</code></td><td>esslipsizeMode 为 clip，numberOfLines 为 2</td><td>限制行数与选择如何省略是两个独立结果</td></tr>
+</table>
+<p style="margin:16px 0 8px;font-weight:700;font-size:14px">图 C · 375 基准怎么适配：尺寸缩放、字号不缩放</p>
+<table>
+<tr><th style="width:16%">目标端</th><th>尺寸处理</th><th>字体处理</th></tr>
+<tr><td><strong>RN</strong></td><td><code>designPx × deviceWidth / 375</code>，再按 PixelRatio 舍入为 dp；百分比保留；极细边框最低收敛到 hairlineWidth</td><td>字号不在 RN 的缩放白名单内，通常保留数字；行高参与缩放（20 → 24）</td></tr>
+<tr><td><strong>Web</strong></td><td><code>designPx × clientWidth / 375</code> 输出 px</td><td>fontSize、letterSpacing 按 16 基准转 rem</td></tr>
+</table>
+<p>等比缩放只能保证几何比例，不能自动解决字体缩放、系统无障碍设置、安全区、横屏、平板、动态文案长度和不同语言换行。不是所有数值都缩放：缩放表只覆盖尺寸、间距、定位、边框、位移等指定字段，opacity、zIndex、flexGrow 这类无量纲值不参与。</p>
+<p style="margin:16px 0 8px;font-weight:700;font-size:14px">图 D · 渐变：不是样式映射，是改组件树</p>
+<p>RN 的普通 View 不能通过 style.background 绘制 CSS 渐变。Figma 先生成受控的 <code>linear-gradient(180deg, …)</code> 字符串，RN 端解析为 colors、locations、start、end，再由 Transformer Pipeline 把原组件替换 / 包裹成 LinearGradient：</p>
+<div class="flow">
+<div class="node plain"><b>View + background</b><small>linear-gradient 字符串</small></div><div class="arrow">→</div>
+<div class="node blue"><b>解析</b><small>角度 → start/end<br>色标 → colors/locations</small></div><div class="arrow">→</div>
+<div class="node teal"><b>Pipeline 包装</b><small>生成包装组件配置树<br>递归渲染</small></div><div class="arrow">→</div>
+<div class="node green"><b>LinearGradient</b><small>colors / locations<br>start / end / style</small></div><div class="arrow">→</div>
+<div class="node plain"><b>原 children</b><small>圆角裁切与可点击区域<br>要复验</small></div>
+</div>
+<p>当前解析器只支持 <code>linear-gradient(numberdeg, color percent, …)</code> 的受控格式：<code>to right</code> 方向关键字、径向 / 锥形 / repeating 渐变、缺省 stop 位置的自动插值都不支持。实测还发现：红到蓝分别用 90deg 和 270deg、色标 0% 与 100%，转换结果起点、终点与颜色顺序完全相同——相反方向在转换结果中已经合并。</p>
+<p style="margin:16px 0 8px;font-weight:700;font-size:14px">图 E · 横向滚动、文本与图片，各走一条特殊处理</p>
+<ul><li><strong>横向滚动：</strong>只有 <code>overflowX / overflowY = scroll</code> 才造滚动配置；普通 RN 容器检测到 horizontal 属性存在即走虚拟列表（FlatList 回收，initialNumToRender 上限 10），SeeMore 例外。数据源仍由 children 转换而来，不是通用无限列表方案。</li>
+<li><strong>文本：</strong>数字先转字符串；<code>line-clamp</code> 提升为 Text 的 <code>numberOfLines</code>；<code>text-overflow</code> 应提升为 <code>ellipsizeMode</code>；Android 数值字重 ≥ 700 归一到 700。</li>
+<li><strong>图片：</strong>模板字符串包装为业务图片数据结构；<code>object-fit</code> 转 <code>resizeMode</code>（contain 留空、cover 裁边）；<code>fill</code> 转 <code>tintColor</code>，单一 tintColor 无法表达任意多色 SVG。</li>
+<li><strong>错误降级：</strong>未知节点两级查找后用固定高度 FallbackView 占位，避免整页白屏；Android 的 <code>StyleSheet.create</code> 异常会被捕获并上报；但属性转换更早抛错时，这个 catch 还没开始执行。</li></ul>
+<div class="say"><b>两分钟讲法：</b><p>「模板不是把 Web HTML/CSS 直接渲染到 RN，而是协议同构：上游生成 JSON DSL，Schema 和 AJV 先校验节点与 RN Style，模板解析器 处理列表、条件、表达式和动态属性，再把节点交给 RN 侧 handler。基础节点映射成 View、Text、Image，商品、Banner、券这些业务语义节点映射成带业务能力的注册组件。RN 最特殊的是样式不能按完整 CSS 处理：白名单会静默丢掉 display、gap、flex 简写这些字段；尺寸按 375 设计宽等比缩放成 dp，但字号通常保留数字；文本的 line-clamp 会提升为 numberOfLines；渐变更典型，Figma 先生成受控的 linear-gradient 字符串，RN 端解析成 colors、locations、start、end，再把普通 View 包装成原生 LinearGradient——所以它不是单纯样式映射，而是会改变组件树。」</p></div>
+<div class="trap"><strong>追问预警：</strong>「表达式怎么执行？」→ 按 32 节窄口径讲：受限 AST + 白名单解释器，只做取值、算术、比较、三元。历史安装包里用过 <code>new Function</code> 生成 render 函数，那是旧做法，不是现行方案，别说成线上能力。「文本截断是不是有个拼写 Bug？」→ 源码里用的是 <code>esslipsizeMode</code>，而 RN 标准属性是 <code>ellipsizeMode</code>——这是源码可见的<strong>疑似缺陷，未经单测与真机验证</strong>，面试时只能说“现状审计发现”，别说线上一定存在截断 Bug。</div>
+</section>
 <section class="card" id="responsive">
 <div class="kicker">样式适配 · 102 · 响应式与自适应架构 ★</div><h2>响应式与自适应架构设计：先分清，再定分层</h2>
 <p class="sub">一句话：<strong>响应式是一套代码连续地变，自适应是多套布局离散地切。</strong>面试官问架构设计，不是问你会不会写媒体查询，是问你怎么在“设备越来越多、改动越来越贵”这个约束下做取舍。</p>
@@ -1836,6 +2107,143 @@ for (const step of PIPELINE) data = step(data); // 顺序固定，单步可换�
 <p>让前端持有草稿和起始版本，提交时带版本号，服务端原子检查并持久化。冲突时保留本地修改并展示差异；若提交可重试，避免重复产生状态变更。前端禁用按钮改善体验，服务端还要复核状态迁移与权限。 怎么想：不要只讲前端禁用按钮，要讲服务端原子检查 + 保留本地修改展示差异 + 可重试幂等。这是现场设计题的答案。</p>
 <h3 style="margin:18px 0 8px;font-size:16px">12.4 错误恢复与幂等</h3>
 <p>保存失败要能重试且幂等，别重复产生状态变更；本地草稿别丢，刷新后能恢复；失败时给明确原因，不是只弹“保存失败”。 Node 场景可讲状态流转接口如何处理输入校验、并发修改和幂等。</p>
+</section>
+<section class="card" id="dsl-defense">
+<div class="kicker">DSL · 108 · 为什么用 DSL</div><h2>模板为什么用 DSL：主题、配置项、出码三个替代方案怎么挡</h2>
+<p class="sub">面试官从“以前怎么做”一路追问到“为什么不用出码”，其实给了三个越来越强的替代方案：<strong>给现有组件换主题、给组件增加配置项、从同一份设计稿生成多端代码。</strong>三种都能做出商品区。你要解释的是：<strong>新风格到来时，团队希望改哪份东西；什么变化仍然值得发客户端。</strong></p>
+<div class="say"><b>90 秒版（直接背）：</b><p>「以前使用者已经能拖入商品组件、选商品，组件内部怎么排由代码决定。如果新需求只有换颜色、改圆角、隐藏标题，我会保留原组件；就算是两三种固定布局，加几个命名变体也更便宜。后来做一键套用模板，变化发生在两个层面。使用者要把模板里的商品换成自己的商品，这用普通组件就能解决。另一层是模板生产者要持续生产新风格：同一个商品区，每张卡里放哪些子节点、价格和按钮放在哪组、哪些内容随商品重复，都可能变化。我们希望这些变化只要落在已有能力内，模板生产者就能交付，消费端也能用已有组件显示。举个例子：设计稿上画几张示例商品卡，转换器识别商品卡后，生成一条“按真实商品列表重复，上限取模板配置”的规则。商品名绑定当前商品的 name。价格和购买按钮保留业务类型，由消费端映射到已有组件。使用者换商品，改的是页面实例数据；模板生产者重排价格和图片，改的是布局树。要增加端上从未支持的购买行为，还是要开发、验证和发布对应实现。这条边界就是我们愿意付出解析器、编辑工具和双端回归成本的原因。它适合重复生产、复用已有能力的风格化模板。如果实际需求一直停留在几个固定款，我会选固定组件加参数。」</p></div>
+<p style="margin:16px 0 8px;font-weight:700;font-size:14px">图 A · 来了一个需求，最小的合理改动是什么</p>
+<table>
+<tr><th style="width:30%">来了一个需求</th><th>最小的合理改动</th><th>谁需要改什么</th></tr>
+<tr><td>页面主色红色换蓝色、卡片改圆角、现有标题隐藏</td><td>主题变量或显隐开关</td><td>设计或运营改几个值</td></tr>
+<tr><td>只支持固定的网格卡和横向卡</td><td>一个组件加两个命名变体</td><td>研发维护两种布局，使用者选其一</td></tr>
+<tr><td>已有商品、价格、图片、按钮需要持续组成新卡型，作者还要调层级、重复项和绑定</td><td>有限节点集上的模板树</td><td>模板生产者组合已有能力，使用者只填开放字段</td></tr>
+<tr><td>新增一种要与系统能力交互的按钮，或需要专门手势、绘制和性能优化</td><td>新业务组件及端侧实现</td><td>研发实现、验证后，决定是否把稳定的配置面开放给模板</td></tr>
+</table>
+<p>有力的反问是“加几个 props 不也行？”——可以，而且值得先试。看看最近几款模板的差异：如果始终能命名为两个枚举和一个开关，就停在这里。若每做一款都要新增“价格放第几行”“按钮属于哪个容器”“这个子行按什么字段重复”，组件参数开始描述一棵树；此时把树作为协议交给工具处理才有收益。这个判断能被历史模板样本验证，不能仅由模板总数推出。</p>
+<p style="margin:16px 0 8px;font-weight:700;font-size:14px">图 B · gap 数字演示：固定间距怎么模拟</p>
+<p>“两张卡各宽 40，容器宽 200，设计要求间距为 5。普通横向流式子节点可给第一张加 5 的右 margin，最后一张跳过；纵向则加底 margin。主轴来自 Figma 的 layoutMode：HORIZONTAL 沿横向加 <code>marginRight</code>，VERTICAL 加 <code>marginBottom</code>。实现里还有一个分支，遇到带 each 的非滚动列表用 space-between——如果容器内只有这两张卡，它会得到 120 的间距。这个分支能用于特定对齐目标，不能保证固定间距还原。”用窄容器、宽容器和换行各画一次，不把单行例子推广到所有布局。RN 0.71 已引入数值型 Flexbox gap，“RN 不支持 gap”必须带历史版本条件。</p>
+<p style="margin:16px 0 8px;font-weight:700;font-size:14px">图 C · Figma 导入时，哪些信息根本不在图里</p>
+<p>让设计师画一张含商品图、名称、价格的卡，再复制两张。此时有三种合理解释：三张固定广告、同一张卡遍历实时商品、或者一张主推卡加两张普通卡。三种解释在稿上可以一模一样。<strong>这一步选错，把输出改成 JSX、RN 或 JSON 都救不回来。</strong>转换器靠命名、节点路径和 Auto Layout 推断结构：有约定的商品图层才知道要绑定真实商品；仅凭一张图片，无法判断它是商品图还是装饰图。设计师把父层重命名后，即便像素一个都没动，也可能同时丢失循环和子图绑定。设计师具体会碰到什么：横排、竖排、普通单行固定间距能自动转换；线性渐变能转换，径向渐变没有同等转换分支；单条纯色描边可映射，多条描边会跳过；自定义字体可以写出字体名，但实际字体资源和度量取决于宿主。设计阶段靠规范约定，模板工具保存时能向操作者报告已编码的规则错误；对丢失效果或端上视觉差异，需对照原稿和目标版本预览。</p>
+<p style="margin:16px 0 8px;font-weight:700;font-size:14px">图 D · 出码方案到底输在哪一项，又能赢回哪一项</p>
+<p>“如果你把 DSL 留作编辑器源稿，再给 Web、RN 出码，我同意，这条路能做。”可视化编辑、动态商品数据、回滚甚至多端复用，双方都能做。真正值得讨论的是<strong>一次改动要发布什么，以及谁承担下一次修改的成本</strong>：</p>
+<table>
+<tr><th style="width:26%">同一次需求</th><th>固定组件加参数</th><th>模板交给端上已有组件渲染</th><th>同一模板编译成各端页面产物</th></tr>
+<tr><td>使用者把三件商品换成五件</td><td>保存选品即可</td><td>保存选品即可</td><td>只要代码与实例数据分开，同样只保存选品</td></tr>
+<tr><td>模板生产者把价格移到图片区，按钮留在底栏</td><td>已有对应变体就选用，否则扩展组件</td><td>已有定位、层级和节点能力即可改树，复用同一渲染端</td><td>改相同的树，再生成、验证并分发新模板产物</td></tr>
+<tr><td>改全站商品价格格式</td><td>改共享价格组件</td><td>端侧价格组件统一修改，老版本仍要考虑</td><td>若生成物引用同一宿主组件，也能集中修复</td></tr>
+<tr><td>新增平台从未有过的交互</td><td>开发组件</td><td>开发端侧组件、注册类型、约定旧端行为</td><td>可用目标端已有 API 手写或生成，依赖新原生能力时仍需相应宿主版本</td></tr>
+</table>
+<p>如果绝大多数模板是已有商品、图片、价格和按钮的重新编排，让新布局进入已有客户端，省去的是每款风格新增可执行产物的构建、兼容分发和排查工作。代价由平台长期承担：支持哪些布局、旧端缺节点怎么办、哪份草稿被哪个版本读过，都得有人管。普通模板越少、每款越特殊，这笔投入越难摊薄。若页面只交付一次、需要研发持续手改，或要求脱离平台独立部署，出码更合算。</p>
+<p style="margin:16px 0 8px;font-weight:700;font-size:14px">图 E · 业界的三个参照，各回答一个问题</p>
+<table>
+<tr><th style="width:20%">公开做法</th><th>和本题的关系</th><th>你可以据此作出的判断</th></tr>
+<tr><td><strong>Shopify Online Store 主题</strong></td><td>JSON 模板记录 section 实例、顺序和设置，section 用 Liquid 实现，可开放 blocks 给使用者增删、排序</td><td>若使用者和模板生产者所需粒度都到区块为止，就选这种较粗的协议；我们的额外成本来自要描述部分区块内部的跨端风格结构</td></tr>
+<tr><td><strong>DivKit</strong></td><td>布局可以由 JSON 描述并复用模板，遇到特殊能力时，custom 组件交由宿主按平台实现</td><td>把“动态发布”限定在客户端已支持的能力集合；通用 SDUI 框架仍需接入电商数据、价格、领券、埋点和使用者编辑规则</td></tr>
+<tr><td><strong>Builder Figma 出码与 Mitosis</strong></td><td>前者支持将设计实现送入代码仓工作流；后者能从同一份组件描述生成包括 React、Vue 和 RN 在内的目标代码</td><td>研发接管代码、交互高度定制时倾向出码；常规变化由模板生产者交付、既有宿主直接消费时倾向配置；也可以从同一份中间模型生成多种产物</td></tr>
+</table>
+<div class="trap"><strong>追问预警：</strong>「你怎么证明 DSL 的工作量更小？」→ 别直接报数字：拿同一批新模板按改动类型复盘——十款中大部分能靠重组已有节点完成，节省的是研发改两端代码、走发布的次数；若多数要新增原生能力，成本只是转移给了渲染器团队。模板制作工时“约两天到半天”是制作经验估算，样本、时间范围、是否计入设计整改与联调未核实，不能把单套制作时长的变化全部归因于 DSL。「设计师到哪一步才知道用了 RN 不支持的能力？」→ 先说反馈时机：设计阶段靠规范约束，生成后校验能拦字段错误，合法但视觉有偏差的要靠预览发现；设计师在画稿时是否收到实时提示，需要核实，别硬讲。</div>
+</section>
+<!-- EDITOR ARCH 110 -->
+<section class="card" id="editor-arch">
+<div class="kicker">开放设计 · 110 · 可视化编辑器五层架构</div><h2>可视化页面编辑器五层架构：谁决定能编什么、谁负责改、谁负责存</h2>
+<p class="sub">以页面可视化搭建为例：运营者打开一个待搭建的页面时，<strong>搭建应用</strong>先决定“这个页面可以编辑什么”；<strong>编辑器</strong>负责“这次操作怎样改变组件实例”；<strong>业务物料</strong>决定“这个组件有哪些字段、如何设置和预览”；<strong>素材与数据服务</strong>提供可持久化的图片、商品和草稿。这个分工解释了为什么拖拽在编辑器里，图片裁剪在公共媒体组件里，而最终发布按钮留在业务页面。</p>
+<p style="margin:16px 0 8px;font-weight:700;font-size:14px">图 A · 五层责任与依赖</p>
+<table>
+<tr><th style="width:14%">层</th><th>提供的能力</th><th style="width:30%">关键实现与依赖</th></tr>
+<tr><td><strong>1 业务宿主</strong></td><td>挂载路由；站点切换、地区语言、访问权限；搭建落地页、草稿列表、模板列表、试用入口；首页、PC 首页、自定义页、活动及品牌日等场景</td><td>应用框架的挂载与路由守卫、内部 UI 组件库与翻译</td></tr>
+<tr><td><strong>2 应用编排与草稿适配</strong></td><td>获取站点元信息及订阅版本；决定物料白名单、数量和固定顺序；加载模板 / 草稿并规范化；创建编辑会话；组织单组件和整页校验、保存、立即发布、定时发布 / 取消、服务端错误回填</td><td>页面上下文、元信息、草稿规范化与序列化适配器</td></tr>
+<tr><td><strong>3 公共编辑器</strong></td><td>UI 层管工具栏、选中、插入提示、预览、属性面板和错误；无 UI 内核管实例集合、默认值、增删改移、模板 ID、校验器和变更事件</td><td>公共编辑器包；Vue、Ajv、Emittery、uuid；主画布拖入用原生 DragEvent</td></tr>
+<tr><td><strong>4 业务物料与设置</strong></td><td>每类楼层提供缩略图、预览、设置面板、默认数据、校验规则；有需要时提供专用读入 / 写出转换</td><td>业务物料包、模板解析器；Vue SFC / TSX；表达式解析用 jsep</td></tr>
+<tr><td><strong>5 共享能力与服务</strong></td><td>媒体库选材、本地上传、图片裁剪、Banner 制作、视频与封面；商品 / 分类 / 营销选择器、查询缓存；草稿、校验、发布、截图等服务适配</td><td>公共媒体组件、媒体服务；Cropper.js、Canvas、OpenType.js</td></tr>
+</table>
+<p>这些层有直接调用：应用宿主直接请求草稿 / 发布服务，物料直接调用媒体选择器，编辑 UI 直接调用内核命令。国际化、埋点和错误监控跨越多层。</p>
+<p style="margin:16px 0 8px;font-weight:700;font-size:14px">图 B · 物料分三类，注册表决定谁能被装入</p>
+<p>首页、活动、自定义三份注册表去重后共 34 种（源码注册口径，单个运营者实际看到的物料依页面类型、版本和功能开关而定）：<strong>页面外观、图片与文本</strong>（封面、页头、横幅、轮播、热点图、视频、文本）；<strong>分类和组合导航</strong>（分类列表、Tab + 分类、横幅 + 分类）；<strong>商品陈列与推荐</strong>（商品网格、商品列表、横向商品集合、新品、推荐、畅销）；<strong>优惠与营销</strong>（组合优惠、加购、闪购、券列表、会员券）；<strong>会员与互动</strong>（会员、互动游戏）。物料内部再组合图片 / 轮播选择、尺寸和比例校验、超链接图、热点绘制、商品选择、类目树、券选择、导航目标预览、日期与倒计时等控件。</p>
+<p style="margin:16px 0 8px;font-weight:700;font-size:14px">图 C · 图片裁剪、素材与上传的分工：可预览 ≠ 可发布</p>
+<p>一张热点图的完整链路：运营者选择图片 → 物料校验尺寸 → 进入裁剪弹窗并确认 → 裁剪结果回到热点图设置面板 → 配置点击区域和跳转目标 → 保存时热点图专用序列化逻辑调用上传接口 → 获得图片资源标识并回写编辑态 → 将图片引用与热点区域一起写入草稿。只看裁剪弹窗会漏掉最重要的持久化边界：<strong>可即时预览的 data URL 和可发布的资源标识处在不同阶段。</strong>裁剪器本身只负责像素（缩放、90° 旋转、水平 / 垂直翻转、重置、读取裁剪参数，经 Canvas 输出图像）；热点和商品链接保存在业务字段中。上传时位图走尺寸 / 比例处理并转 Blob，GIF 单独处理；URL 可作为资源地址上传；已有引用直接返回；服务层最多尝试三次。</p>
+<p style="margin:16px 0 8px;font-weight:700;font-size:14px">图 D · 宿主如何接入编辑器（五步）</p>
+<div class="flow">
+<div class="node plain"><b>① 进入页面</b><small>路由声明功能键<br>与站点访问权限</small></div><div class="arrow">→</div>
+<div class="node blue"><b>② 决定能用什么</b><small>订阅版本推导功能配置<br>与数量限制，装入物料</small></div><div class="arrow">→</div>
+<div class="node teal"><b>③ 打开草稿</b><small>取数与发布接口分派<br>旧数据规范化</small></div><div class="arrow">→</div>
+<div class="node amber"><b>④ 创建会话</b><small>编辑器创建函数传入配置<br>得到编辑器与预览组件</small></div><div class="arrow">→</div>
+<div class="node green"><b>⑤ 保存和发布</b><small>序列化适配器映射<br>为后端草稿数据</small></div>
+</div>
+<div class="say"><b>两分钟讲法：</b><p>「可视化页面编辑器分五层：最上面是业务宿主，管路由、站点权限和入口；第二层是应用编排，管订阅版本决定能用什么物料、草稿怎么规范化、保存和发布；第三层是公共编辑器，UI 层管工具栏、画布和设置面板，无 UI 内核管实例集合、默认值、增删改移和校验；第四层是业务物料，每类楼层自己提供预览、设置面板、默认值和校验；第五层是共享能力，媒体库选材、图片裁剪、商品选择器这些跨业务复用。最容易讲错的是图片那条链：裁剪弹窗里看到的是 data URL，能即时预览；保存时要上传拿到资源标识回写编辑态，草稿里存的才是可发布的引用——预览和发布是两个阶段。热点图也一样，裁剪只管像素，热点区域和跳转目标存在业务字段里。」</p></div>
+<div class="trap"><strong>追问预警：</strong>「34 种物料是全量吗？」→ 那是三份注册表去重后的源码口径，单个运营者实际看到的依页面类型、版本和功能开关而定，别报成线上全量。「线上版本是多少？」→ 宿主声明的包版本不自动等于线上实际发布版本；实际地区、权限、功能开关和线上 SDK 版本均为待核实。</div>
+</section>
+<!-- EDITOR EXTRACT 111 -->
+<section class="card" id="editor-extract">
+<div class="kicker">开放设计 · 111 · 编辑器抽象两步走</div><h2>编辑器抽象两步走：先抽公共包，再抽无 UI 内核</h2>
+<p class="sub">抽出来的是一套<strong>页面搭建的编辑流程</strong>：给定可用组件、默认数据、数量和顺序规则，编辑器能让用户添加组件、看到预览、选中并修改组件、定位校验错误，再把结果交回宿主保存。不同物料保留各自的外观和字段；页面搭建工具和模板生产工具保留各自的数据来源和交付流程。这件事分两步完成：<strong>第一步解决“另一套搭建工具如何复用已有编辑能力”，第二步解决“编辑数据操作、界面和宿主业务怎样分开演进”。</strong></p>
+<p style="margin:16px 0 8px;font-weight:700;font-size:14px">图 A · 抽象之前，改一次组件会经过什么地方</p>
+<table>
+<tr><th style="width:22%">操作</th><th>抽包前的状态</th><th>对复用的影响</th></tr>
+<tr><td>从左侧拖一个组件</td><td>业务工具栏读取功能开关和数量限制，绑定原生拖拽事件，写入业务 Store 的拖拽状态</td><td>单独复制工具栏，拖拽状态和限制规则仍依赖原页面的 Store</td></tr>
+<tr><td>选中画布里的组件并显示错误</td><td>编辑页直接读取页面数据、当前选中组件、校验器，绑定选中与校验动作</td><td>复用预览时还要重建“当前选中谁、错误归谁、何时校验”的协作关系</td></tr>
+<tr><td>保存或发布</td><td>同一个页面连接保存、发布、定时发布及取消定时发布等动作</td><td>编辑完成与页面发布流程容易一起被搬走，而模板工具只需要其中一部分</td></tr>
+</table>
+<p>最直观的证据是业务仓的抽包 diff：旧的工具栏、预览、编辑面板三组容器被删除；同一次提交引入公共包、收缩业务侧状态，并把业务提示放入插槽。</p>
+<p style="margin:16px 0 8px;font-weight:700;font-size:14px">图 B · 两步时间线</p>
+<table>
+<tr><th style="width:16%">时间</th><th>变更</th><th>能确认的事</th></tr>
+<tr><td>第一年 5 月</td><td>公共包新增编辑器包、编辑器组件、编辑 Store、初始化与组件配置契约；第一版入口是编辑器初始化函数</td><td>第一版把“一次编辑操作所需的共同状态和流程”放进包里，业务数据来源与最终动作交给宿主</td></tr>
+<tr><td>第一年 5 月</td><td>业务代码仓迁移已有页面和容器，引入公共包；保存、校验相关状态的接线发生变化，定时发布等业务入口保留</td><td>能和新增包双向核对</td></tr>
+<tr><td>第一年 5 月下旬</td><td>加入组件配置与草稿样本；测试覆盖初始化、序列化、无效组件、本地与服务端错误</td><td>当时复用的是数据行为和界面</td></tr>
+<tr><td>第一年 6–7 月</td><td>补上序列化前处理结果回写；组件更新后刷新对应校验结果</td><td>两次修复揭示共享流程必须维护的数据一致性</td></tr>
+<tr><td>第一年 11 月</td><td>模板生产工具用两组物料初始化编辑器</td><td>独立消费方实际接入的证据</td></tr>
+<tr><td>第二年 2–4 月</td><td>新增无 UI 数据内核；随后重构界面编辑层、补校验测试，再加入组件顺序规则与预览位置测试</td><td>数据内核与界面编辑层分开演进</td></tr>
+<tr><td>第二年 6–9 月</td><td>新业务实现用编辑器创建函数注入组件和保存函数，接入服务端错误；后续清理旧代码</td><td>业务宿主完成新接口接入和旧实现清理</td></tr>
+</table>
+<p style="margin:16px 0 8px;font-weight:700;font-size:14px">图 C · 第一版具体抽了什么（四件）</p>
+<ul><li><strong>编辑界面与宿主插槽：</strong>编辑器组件组装工具栏和创建器，包内含预览、编辑面板等容器；头部、预览头部、预览尾部由调用方填充。若只抽三个展示组件，选中态、错误态、编辑模式仍要每套页面重新接线；连同编辑状态一起抽，才闭合了用户操作。</li>
+<li><strong>物料接入契约：</strong>物料配置契约把类型、默认属性、预览组件、工具栏缩略图、设置面板、校验规则和错误文案绑定到同一类物料。新增横幅时，开发者仍要实现横幅的字段、设置控件和预览；工具栏如何列出、选中后在哪个面板展示、怎样加入统一校验流程，都有现成入口。</li>
+<li><strong>流程骨架与可替换依赖：</strong>编辑器配置对象接受功能配置、物料配置、钩子、接口、工具和可选插件；接口明确约定拉取草稿、校验草稿、保存草稿。公共层组织何时初始化组件和校验器、何时读草稿；宿主决定去哪里取数、如何处理特定业务。</li>
+<li><strong>保存前的数据转换：</strong>以热点图为例，保存前上传图片并把返回的标识写到组件数据；随后明确把处理结果按组件 ID 回写编辑态。这里有两份必须一致的数据：本次将发送的数据，以及用户继续编辑时看到的草稿。只转换提交参数会留下状态分歧。</li></ul>
+<p style="margin:16px 0 8px;font-weight:700;font-size:14px">图 D · 第二版重新划了哪几条边界</p>
+<table>
+<tr><th style="width:20%">所在层</th><th>负责的决定</th></tr>
+<tr><td><strong>业务宿主</strong></td><td>本页可用什么物料、数量和固定顺序、如何保存某个组件、如何发布、怎样接服务端错误</td></tr>
+<tr><td><strong>数据内核</strong></td><td>持有组件集合，按类型生成规范化组件，执行增删改移，发出变更事件；提供校验器</td></tr>
+<tr><td><strong>界面编辑层</strong></td><td>把内核、注册表和页面规则组装成编辑器、预览、工具栏、设置面板；维护选中、拖拽与可展示的错误状态</td></tr>
+<tr><td><strong>业务物料</strong></td><td>提供自身预览、设置面板、缩略图和属性契约；通过公共回调提交修改</td></tr>
+</table>
+<p>由此能区分三件事：<strong>浏览器回答鼠标拖到了哪里，编辑层回答那里能否放，数据内核负责怎样形成有效组件实例。</strong>简单列表排序库可以协助处理手势；同类型数量、固定顺序和实例规范化仍然属于页面搭建领域。另一个一致性坑：轮播图第二项缺链接，用户删除第一项后，原第二项变为第一项，错误若仍挂在下标 1，面板就会指错图——设置面板对业务数组执行操作时，也将同一操作和路径交给校验更新入口。</p>
+<div class="say"><b>两分钟讲法：</b><p>「第一版是从已有业务里抽的。当时连“拖一个组件进来”都同时依赖页面工具栏、业务 Store 的拖拽状态、画布和设置面板。抽包是把这段编辑流程抽到公共包，让物料提供预览、设置和校验配置，宿主提供草稿接口和页面能力。后来另一套模板生产工具实际接了这套入口，用自己的模板分组和数量规则复用编辑能力。抽象里比较难的是数据一致性，比如图片保存前上传得到标识，还要回写编辑态；数组项删除后，错误提示也得对齐新位置。二期把数据操作进一步抽成无 UI 内核，界面包负责画布、工具栏、属性面板和错误展示。项目最能证明的收益，是同一套编辑协议有了独立消费方，并把“怎么编辑”与“页面怎么发布”拆开了。」</p></div>
+<div class="trap"><strong>追问预警：</strong>「抽包方案是当年的评审结论吗？」→ 不是：方案部分是<strong>历史重建稿</strong>，按技术评审口径编写，当年的原始评审文档、结论与参会人未取得；方案取舍、迁移顺序与验收建议是重建的推演，灰度安排及线上结果待核实，别说成当年会议原话。「收益怎么量化？」→ 团队当年的正式目标、节省人天、接入周期、线上性能收益均为待核实；只讲可核实的部分：独立消费方、数据一致性修复。</div>
+</section>
+<section class="card" id="editor-drag">
+<div class="kicker">交互 · 112 · 编辑器拖拽怎么做</div><h2>编辑器拖拽怎么做：合法落点、命中规则与库选型</h2>
+<p class="sub">结论先行：<strong>保留页面数据内核和物料协议；桌面主画布先修落点一致性，普通列表优先采用成熟排序库。</strong>当产品需要多容器、触屏编辑或跨区移动时，再更换输入和命中检测层。整套替换编辑器应由页面模型的变化驱动，例如使用者需要自定义容器树、布局和事件绑定。把横幅从第三位换到第五位，本身不足以支撑这样一次迁移。</p>
+<p style="margin:16px 0 8px;font-weight:700;font-size:14px">图 A · 主画布实际解决哪两种操作</p>
+<table>
+<tr><th style="width:18%">操作</th><th>代码怎么走</th></tr>
+<tr><td><strong>添加新组件</strong></td><td>从工具栏拖入时，dragstart 记录类型、尺寸、鼠标偏移和模板候选；dragover 计算可插入位置，结合命中区块的上半区或下半区更新插入提示；drop 时调用内核的新增接口，传入类型、位置和可选模板 ID，成功后选中新实例；内核检查同类型数量上限并规范化组件。拖动过程中只展示位置，松手时才提交模型</td></tr>
+<tr><td><strong>移动已有组件</strong></td><td>当前主预览提供受限的上移、下移按钮，调用内核的移动接口；普通项不能越过固定项，固定项只能与相邻同类型固定项换序。长页面里从第 3 项移到第 15 项需要多次点击——这是确定的短板</td></tr>
+</table>
+<p style="margin:16px 0 8px;font-weight:700;font-size:14px">图 B · 合法落点存在可复现的反例</p>
+<p>直接调用插入位置计算函数实测（数字是物料类型，索引从零开始，表示插在对应元素之前）：</p>
+<table>
+<tr><th>已有类型</th><th>固定顺序</th><th>待加类型</th><th>函数实际结果</th><th>插入后的含义</th></tr>
+<tr><td>[1,3]</td><td>[1,2]</td><td>2</td><td>[1]</td><td>结果为 [1,2,3]，符合顺序；这也是仓库已有用例</td></tr>
+<tr><td><strong>[2,3]</strong></td><td>[1,2,3]</td><td><strong>1</strong></td><td><strong>[0,1]</strong></td><td>选位置 1 会得到 [2,1,3]，固定前缀失序；该例无需重复类型</td></tr>
+<tr><td>[1,2,3]</td><td>[1,2,3]</td><td>1</td><td>[0,1,2]</td><td>如果数量允许，选位置 2 会得到 [1,2,1,3]</td></tr>
+</table>
+<p>原因在于算法会收集每个“当前项的顺序大于或等于待插入项”的位置，仅对右侧元素做这一判断，无法保证插入处左侧也有序。内核新增接口检查数量和索引范围后直接插入。建议用同一条约束定义提示和提交：先在候选位置插入，再检查固定类型是否构成合法前缀且顺序非降。输入库只能给出候选位置，最终放行应由所有添加入口共享。已复现函数行为，线上是否可达尚待核实。</p>
+<p style="margin:16px 0 8px;font-weight:700;font-size:14px">图 C · 命中和滚动对宿主布局有隐含假设</p>
+<p>每个 dragover 会映射组件类型，并扫描预览节点；自动滚动使用固定步长和节流，顶部判断直接使用常数；节点边界用视口坐标，而事件计算使用 pageY。页面本身发生滚动、头部高度改变或同页存在两个预览时，应实测插入线是否漂移、滚动目标是否串到另一画布。源码能证明这些假设存在，尚无帧率或线上卡顿数据。可以先把 DOM 查询限定到当前画布引用，采用同一坐标系并实测滚动容器边界。还有一个体验决策：命中非法索引时当前代码取第一个允许位置；如果该位置离指针很远，使用者可能误解最终落点。可比较“最近合法位置”“保留禁止提示”两种交互，判断依据应是误放率及完成时间。</p>
+<p style="margin:16px 0 8px;font-weight:700;font-size:14px">图 D · 拖拽库按交互目标怎么选</p>
+<table>
+<tr><th style="width:18%">候选</th><th>可以交给它的工作</th><th>接入代价与适用条件</th></tr>
+<tr><td><strong>现有原生 DragEvent 实现</strong></td><td>桌面工具栏拖入、垂直画布插入提示，与现有命令和埋点接线成熟</td><td>保留成本最低，团队承担命中、滚动、浏览器差异和操作反馈；适合输入类型、布局和规模稳定时做小步修正</td></tr>
+<tr><td><strong>SortableJS / Vue.Draggable</strong></td><td>同级重排、跨列表分组、克隆、拖动手柄、动画和触控支持；Vue 包可同步列表</td><td>适合轮播、素材列表、模板测试等“移动一条数据”的场景。主画布若同时让库改业务数组又调用 addComponent，会产生两个写入口——用 UI 投影承接排序意图，验证后只提交一次领域命令；取消时恢复投影</td></tr>
+<tr><td><strong>Atlassian Pragmatic drag and drop</strong></td><td>用 draggable、drop target、monitor 组织原生拖放生命周期，按需组合能力，保留自定义插入线</td><td>如果目标是保留现有模型和画布表现，同时减少手写全局监听，这是直接的候选；目标注册、插入前后判断、规则校验和无障碍替代操作仍有工作量</td></tr>
+<tr><td><strong>dnd kit</strong></td><td>通过传感器、可放置目标和修饰器处理更丰富的输入与布局；官网列出 Vue 适配</td><td>当触屏、键盘、网格或多区域交互成为明确需求时优先做样例；要验证项目实际 Vue 版本、滚动容器、焦点与现有物料事件冲突</td></tr>
+</table>
+<p>Vue.Draggable 的 move 回调可以拒绝移动，因此“我们有业务规则所以不能用库”并不成立。真正影响选型的是：业务是否接受库的列表更新时机，是否需要把非法位置吸附到另一个合法位置，以及一次拖动代表复制模板、移动已有实例，还是创建一个具有新 ID 的业务组件。</p>
+<div class="say"><b>两分钟讲法：</b><p>「桌面主画布保留内核和现有交互，先处理顺序一致性：插入位置计算函数有个可复现的反例，已有 [2,3]、固定顺序 [1,2,3]、待加 1，函数返回 [0,1]，选位置 1 会得到 [2,1,3] 失序——因为它只对右侧元素判断顺序，没保证左侧也有序。换库并不会让这个问题消失。其次修正滚动边界与作用域，并补上键盘可执行的操作。已有列表的高频长距离排序优先试 SortableJS，对已有实例提供拖动换序和“移动到第几位”，两者复用一个接受实例 ID 的移动命令。嵌套容器、触屏运营端、多团队自由搭建再按变化发生的层级升级：只是输入方式增加，先替换拖拽适配层；容器成为一等实体，先扩展位置模型及约束，再比命中库；如果连物料生态、样式系统和事件编排都要开放，再把 LowCodeEngine 或 GrapesJS 纳入整个平台验证。」</p></div>
+<div class="trap"><strong>追问预警：</strong>「反例在线上发生过吗？」→ 已复现函数行为，线上是否可达尚待核实，别说成线上事故。「换个库是不是就解决了？」→ 不是：顺序一致性是领域约束，不是库的能力；先修“提示与提交用同一条约束”，再谈库。验收条件就两条：对每个返回位置，实际插入后仍满足约束；成功只创建一个实例和一个 ID，取消或拒绝时草稿无变化。</div>
 </section>
 <div class="cat-divider" id="cat-九"><h2><span class="cat-no">九</span>项目拆解思路</h2><p>项目题通用拆解方法</p></div>
 <section class="card" id="prep-3">
