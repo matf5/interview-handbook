@@ -152,7 +152,7 @@ table{font-size:12px}
 <body>
 <div class="wrap">
 <div class="layout">
-<aside class="sidebar" aria-label="侧边导航"><nav class="toc" aria-label="目录"><div class="toc-group"><span class="toc-label">一 · 前端基础</span><div class="toc-links"><a href="#loop">事件循环 &amp; Promise：微任务永远插队</a><a href="#node-loop">Node 事件循环：六个阶段 + libuv 线程池</a><a href="#browser">从输入 URL 到可交互：一次请求的完整一生</a><a href="#http">HTTP / 缓存 / 跨域：一套图讲完</a><a href="#security">XSS / CSRF + 登录鉴权：攻击怎么发生，防在哪层</a><a href="#css">CSS 布局速记：盒模型、BFC、Flex / Grid</a><a href="#ast">AST 的原理：词法分析 → 语法分析 → 树怎么生成</a><a href="#memory">内存占用统计怎么做：先分清“看什么数”，再定“怎么采”</a><a href="#linkage-sub">联动与细粒度订阅</a></div></div><div class="toc-group"><span class="toc-label">二 · 框架原理</span><div class="toc-links"><a href="#vue2">Vue2 响应式：defineProperty + Dep / Watcher</a><a href="#vue3">Vue3 响应式：Proxy + track / trigger</a><a href="#vue-compare">Vue2 vs Vue3 全对比：生命周期、原理、API、迁移</a><a href="#vue-faq">Vue 高频面试题：十二道必答题，每道只背一个得分点</a><a href="#vue-upgrade">Vue2 升 Vue3 要考虑什么：一张清单 + 一条渐进路线</a><a href="#micro-fe">微前端原理：先讲组织问题，再讲五种路线、隔离、通信与选型</a><a href="#react">React：一次更新怎么走完 + 状态放哪</a><a href="#react-faq">React 高频追问：Fiber、Diff、Hooks 原理与并发</a><a href="#react-traps">React 七个高频陷阱：闭包、缓存、身份、状态、并发与两类边界</a><a href="#state">状态管理原理：Redux / Zustand / MobX / Atom / Vuex / Pinia</a></div></div><div class="toc-group"><span class="toc-label">三 · 渲染与性能</span><div class="toc-links"><a href="#vlist">虚拟列表：只渲染看得见的那十几行</a><a href="#eltable">Element UI 表格为什么卡：一份数据渲染三份 DOM，和 el-table-v2 的解法</a><a href="#chart">10 万+ 数据点曲线图：先减数据，再谈渲染</a><a href="#perf">前端性能优化：先拆 LCP，再对症下药</a><a href="#perf-scenarios">性能场景题：十个场景，同一套打法——先定位，再优化</a><a href="#perf-debug">前端性能排查与优化：先归因，再动手，最后同讲法验收</a><a href="#engines">渲染引擎、JS 引擎与 CPU / GPU：代码最后怎么变成像素</a><a href="#perf-measure">H5 性能采集与聚合：从一次访问算到线上 P75</a><a href="#rn-perf">RN 性能测量：冷启动、内容可见、交互反馈、慢帧</a><a href="#rn-perf-optim">RN 性能优化全景</a><a href="#render-modes">DOM / SVG / Canvas 2D / WebGL：一张图看懂四条渲染路径</a><a href="#canvas-webgl">Canvas 2D 每帧自己画，WebGL 把管线交给 GPU</a><a href="#render-perf">渲染性能优化：先定位瓶颈，再按瓶颈选手段</a><a href="#web-vitals">Google 官方性能指标：Core 只有 3 个，INP 与 RUM 怎么采</a><a href="#page-perf">分析一个页面性能：先定指标和分群，再拿一条样本做归因</a></div></div><div class="toc-group"><span class="toc-label">四 · 构建与工程化</span><div class="toc-links"><a href="#build">Webpack vs Vite + TypeScript 速记</a><a href="#tooling">Webpack / Vite 深挖 + npm 包的导出（exports）</a><a href="#monorepo">npm / pnpm 之争 + Nx vs Turborepo</a><a href="#webpack-flow">Webpack 面经：基本概念 + 完整构建流程</a></div></div><div class="toc-group"><span class="toc-label">五 · 计算机基础与手写题</span><div class="toc-links"><a href="#more">深拷贝 &amp; 设计模式：一页速记</a><a href="#patterns">设计模式实例图鉴：每个模式都落到具体场景里</a><a href="#prep-4">计算机基础：数据结构、算法与手写题</a><a href="#prep-13">Coding 题：四道必练题，带思考过程与验收</a><a href="#js-basics">JS 基础三连</a></div></div><div class="toc-group"><span class="toc-label">六 · 服务端与全栈</span><div class="toc-links"><a href="#fs-map">全栈能力地图：面试官到底在分哪几层考你</a><a href="#fs-node">Node 服务一条链：一个请求在你的服务里怎么被处理干净</a><a href="#fs-deploy">部署与可观测：上线不是结束，是另一条链的开始</a><a href="#tech-platform">实现一个技术中台服务要考虑什么：先服务业务，再谈技术</a><a href="#node-core">Node 核心三件套：模块怎么加载、二进制怎么流、错误怎么收</a><a href="#node-scale">洋葱模型、多进程与 Redis：Node 怎么从一个进程长成一个服务</a><a href="#node-prod">Node 上生产：校验、限流熔断、优雅关闭、日志监控</a><a href="#ssr">服务端渲染过程：从请求到可交互</a><a href="#node-ssr">Node + Express 手写 SSR：没有框架替你做决定，整条链自己接</a><a href="#backend">后端全链路：一个请求在服务端经历什么</a><a href="#api">接口设计：REST、分页、错误码与幂等</a><a href="#db">数据库：索引、事务与表设计（前端要懂的那部分）</a><a href="#cache">缓存三大问题、消息队列与实时通信</a><a href="#next">Next.js：不是新渲染原理，是把渲染策略做成框架约定</a><a href="#nuxt">Nuxt.js：同一套 SSR 思想，换成 Vue + Nitro 来实现</a><a href="#ssr-frameworks">Next vs Nuxt vs 手写 Node：一张表选完 SSR 框架</a><a href="#ssr-decide">SSR 决策、鉴权、限流与 CDN：先画依赖，再谈收益</a><a href="#ssr-from-zero">从 0 把一个页面接入 SSR：先算账，再选形态，最后才写代码</a><a href="#ssr-machines">接入 SSR 涉及什么机器：CSR 只要两类，SSR 要多一层渲染机</a><a href="#ssr-gateway">网关怎么分流 SSR / CSR，服务端三指标与 CLS 怎么算</a></div></div><div class="toc-group"><span class="toc-label">七 · 跨端与样式适配</span><div class="toc-links"><a href="#i18n">国际化 / 本地化：语言是请求级上下文，不是全局变量</a><a href="#rn">跨端总论 + RN 专题：先记一个模型，再看 RN 怎么取舍</a><a href="#rn-ssr">RN 有没有 SSR</a><a href="#rn-hot-update">RN 热更新与多包架构</a><a href="#h5-style">H5 样式适配：先搞清三组数，再谈单位</a><a href="#rn-style">RN 样式适配：Yoga 只算布局，样式没有 CSS 那套</a><a href="#multi-style">H5 多端样式适配：同一份样式描述，多端怎么对得上</a><a href="#mobile-pitfalls">移动端常见坑：十个坑，按“先定位再修”讲</a><a href="#rn-pitfalls">RN 常见坑：十个坑，按“线程 → 列表 → 桥 → 平台”讲</a><a href="#rn-template">DSL 模板在 RN 里落地</a><a href="#responsive">响应式与自适应架构设计：先分清，再定分层</a></div></div><div class="toc-group"><span class="toc-label">八 · 开放问题与系统设计</span><div class="toc-links"><a href="#fs-design">全栈系统设计答题框架：任何题都按这六步走，不慌</a><a href="#prep-1">怎么思考：五套回答框架，全部题目都套它们</a><a href="#prep-14">开放设计题：五道现场题，怎么想</a><a href="#prep-12">生产管理系统：列表、竞态、大数据、版本冲突</a><a href="#dsl-defense">模板为什么用 DSL</a><a href="#editor-arch">可视化编辑器五层架构</a><a href="#editor-extract">编辑器抽象两步走</a><a href="#editor-drag">编辑器拖拽怎么做</a></div></div><div class="toc-group"><span class="toc-label">九 · 项目拆解思路</span><div class="toc-links"><a href="#prep-3">项目深挖：怎么讲才经得起追问</a></div></div><div class="toc-group"><span class="toc-label">十 · 软技能与面试策略</span><div class="toc-links"><a href="#prep-2">自我介绍：两分钟版，只背结构，不背逐字稿</a><a href="#prep-16">HR 常见题与反问清单</a></div></div><div class="toc-group"><span class="toc-label">十一 · AI 与 Agent</span><div class="toc-links"><a href="#ag-map">Agent 面试地图：五层考点，别只停在「会调 API」</a><a href="#ag-design">Agent 系统设计框架：给任何 Agent 题都能套的六个格子</a><a href="#ag-tools">工具调用深挖：Schema、报错、重试，和 MCP 到底何时才需要</a><a href="#ag-prod">评测、成本与安全：Demo 到生产之间隔着这一节</a><a href="#agent">AI Agent 思路：一个带工具的循环，不是一次问答</a><a href="#sse">SSE 流式：单向推送、断线重连与增量渲染</a><a href="#rag">AI 专题：LLM → RAG → Agent → 评测安全，给模型加约束的四层工程</a><a href="#agent-memory">Agent 上下文管理与记忆：模型本身无记忆，记忆是工程外挂</a></div></div></nav></aside>
+<aside class="sidebar" aria-label="侧边导航"><nav class="toc" aria-label="目录"><div class="toc-group"><span class="toc-label">一 · 前端基础</span><div class="toc-links"><a href="#loop">事件循环 &amp; Promise：微任务永远插队</a><a href="#node-loop">Node 事件循环：六个阶段 + libuv 线程池</a><a href="#browser">从输入 URL 到可交互：一次请求的完整一生</a><a href="#http">HTTP / 缓存 / 跨域：一套图讲完</a><a href="#security">XSS / CSRF + 登录鉴权：攻击怎么发生，防在哪层</a><a href="#css">CSS 布局速记：盒模型、BFC、Flex / Grid</a><a href="#ast">AST 的原理：词法分析 → 语法分析 → 树怎么生成</a><a href="#memory">内存占用统计怎么做：先分清“看什么数”，再定“怎么采”</a><a href="#linkage-sub">联动与细粒度订阅</a></div></div><div class="toc-group"><span class="toc-label">二 · 框架原理</span><div class="toc-links"><a href="#vue2">Vue2 响应式：defineProperty + Dep / Watcher</a><a href="#vue3">Vue3 响应式：Proxy + track / trigger</a><a href="#vue-compare">Vue2 vs Vue3 全对比：生命周期、原理、API、迁移</a><a href="#vue-faq">Vue 高频面试题：十二道必答题，每道只背一个得分点</a><a href="#vue-more">Vue 常见面试题深挖：key 与 Diff 算法、编译优化、响应式清理、nextTick 与 KeepAlive</a><a href="#vue-upgrade">Vue2 升 Vue3 要考虑什么：一张清单 + 一条渐进路线</a><a href="#micro-fe">微前端原理：先讲组织问题，再讲五种路线、隔离、通信与选型</a><a href="#react">React：一次更新怎么走完 + 状态放哪</a><a href="#react-faq">React 高频追问：Fiber、Diff、Hooks 原理与并发</a><a href="#react-traps">React 七个高频陷阱：闭包、缓存、身份、状态、并发与两类边界</a><a href="#react-more">React 常见面试题深挖：key 身份与列表 Diff、重渲染、Context、Ref、Effect 时机与 React 19</a><a href="#state">状态管理原理：Redux / Zustand / MobX / Atom / Vuex / Pinia</a></div></div><div class="toc-group"><span class="toc-label">三 · 渲染与性能</span><div class="toc-links"><a href="#vlist">虚拟列表：只渲染看得见的那十几行</a><a href="#eltable">Element UI 表格为什么卡：一份数据渲染三份 DOM，和 el-table-v2 的解法</a><a href="#chart">10 万+ 数据点曲线图：先减数据，再谈渲染</a><a href="#perf">前端性能优化：先拆 LCP，再对症下药</a><a href="#perf-scenarios">性能场景题：十个场景，同一套打法——先定位，再优化</a><a href="#perf-debug">前端性能排查与优化：先归因，再动手，最后同讲法验收</a><a href="#engines">渲染引擎、JS 引擎与 CPU / GPU：代码最后怎么变成像素</a><a href="#perf-measure">H5 性能采集与聚合：从一次访问算到线上 P75</a><a href="#rn-perf">RN 性能测量：冷启动、内容可见、交互反馈、慢帧</a><a href="#rn-perf-optim">RN 性能优化全景</a><a href="#render-modes">DOM / SVG / Canvas 2D / WebGL：一张图看懂四条渲染路径</a><a href="#canvas-webgl">Canvas 2D 每帧自己画，WebGL 把管线交给 GPU</a><a href="#render-perf">渲染性能优化：先定位瓶颈，再按瓶颈选手段</a><a href="#web-vitals">Google 官方性能指标：Core 只有 3 个，INP 与 RUM 怎么采</a><a href="#page-perf">分析一个页面性能：先定指标和分群，再拿一条样本做归因</a></div></div><div class="toc-group"><span class="toc-label">四 · 构建与工程化</span><div class="toc-links"><a href="#build">Webpack vs Vite + TypeScript 速记</a><a href="#tooling">Webpack / Vite 深挖 + npm 包的导出（exports）</a><a href="#monorepo">npm / pnpm 之争 + Nx vs Turborepo</a><a href="#webpack-flow">Webpack 面经：基本概念 + 完整构建流程</a></div></div><div class="toc-group"><span class="toc-label">五 · 计算机基础与手写题</span><div class="toc-links"><a href="#more">深拷贝 &amp; 设计模式：一页速记</a><a href="#patterns">设计模式实例图鉴：每个模式都落到具体场景里</a><a href="#prep-4">计算机基础：数据结构、算法与手写题</a><a href="#prep-13">Coding 题：四道必练题，带思考过程与验收</a><a href="#js-basics">JS 基础三连</a></div></div><div class="toc-group"><span class="toc-label">六 · 服务端与全栈</span><div class="toc-links"><a href="#fs-map">全栈能力地图：面试官到底在分哪几层考你</a><a href="#fs-node">Node 服务一条链：一个请求在你的服务里怎么被处理干净</a><a href="#fs-deploy">部署与可观测：上线不是结束，是另一条链的开始</a><a href="#tech-platform">实现一个技术中台服务要考虑什么：先服务业务，再谈技术</a><a href="#node-core">Node 核心三件套：模块怎么加载、二进制怎么流、错误怎么收</a><a href="#node-scale">洋葱模型、多进程与 Redis：Node 怎么从一个进程长成一个服务</a><a href="#node-prod">Node 上生产：校验、限流熔断、优雅关闭、日志监控</a><a href="#ssr">服务端渲染过程：从请求到可交互</a><a href="#node-ssr">Node + Express 手写 SSR：没有框架替你做决定，整条链自己接</a><a href="#backend">后端全链路：一个请求在服务端经历什么</a><a href="#api">接口设计：REST、分页、错误码与幂等</a><a href="#db">数据库：索引、事务与表设计（前端要懂的那部分）</a><a href="#cache">缓存三大问题、消息队列与实时通信</a><a href="#next">Next.js：不是新渲染原理，是把渲染策略做成框架约定</a><a href="#nuxt">Nuxt.js：同一套 SSR 思想，换成 Vue + Nitro 来实现</a><a href="#ssr-frameworks">Next vs Nuxt vs 手写 Node：一张表选完 SSR 框架</a><a href="#ssr-decide">SSR 决策、鉴权、限流与 CDN：先画依赖，再谈收益</a><a href="#ssr-from-zero">从 0 把一个页面接入 SSR：先算账，再选形态，最后才写代码</a><a href="#ssr-machines">接入 SSR 涉及什么机器：CSR 只要两类，SSR 要多一层渲染机</a><a href="#ssr-gateway">网关怎么分流 SSR / CSR，服务端三指标与 CLS 怎么算</a></div></div><div class="toc-group"><span class="toc-label">七 · 跨端与样式适配</span><div class="toc-links"><a href="#i18n">国际化 / 本地化：语言是请求级上下文，不是全局变量</a><a href="#rn">跨端总论 + RN 专题：先记一个模型，再看 RN 怎么取舍</a><a href="#rn-ssr">RN 有没有 SSR</a><a href="#rn-hot-update">RN 热更新与多包架构</a><a href="#h5-style">H5 样式适配：先搞清三组数，再谈单位</a><a href="#rn-style">RN 样式适配：Yoga 只算布局，样式没有 CSS 那套</a><a href="#multi-style">H5 多端样式适配：同一份样式描述，多端怎么对得上</a><a href="#mobile-pitfalls">移动端常见坑：十个坑，按“先定位再修”讲</a><a href="#rn-pitfalls">RN 常见坑：十个坑，按“线程 → 列表 → 桥 → 平台”讲</a><a href="#rn-template">DSL 模板在 RN 里落地</a><a href="#responsive">响应式与自适应架构设计：先分清，再定分层</a></div></div><div class="toc-group"><span class="toc-label">八 · 开放问题与系统设计</span><div class="toc-links"><a href="#fs-design">全栈系统设计答题框架：任何题都按这六步走，不慌</a><a href="#prep-1">怎么思考：五套回答框架，全部题目都套它们</a><a href="#prep-14">开放设计题：五道现场题，怎么想</a><a href="#prep-12">生产管理系统：列表、竞态、大数据、版本冲突</a><a href="#dsl-defense">模板为什么用 DSL</a><a href="#editor-arch">可视化编辑器五层架构</a><a href="#editor-extract">编辑器抽象两步走</a><a href="#editor-drag">编辑器拖拽怎么做</a></div></div><div class="toc-group"><span class="toc-label">九 · 项目拆解思路</span><div class="toc-links"><a href="#prep-3">项目深挖：怎么讲才经得起追问</a></div></div><div class="toc-group"><span class="toc-label">十 · 软技能与面试策略</span><div class="toc-links"><a href="#prep-2">自我介绍：两分钟版，只背结构，不背逐字稿</a><a href="#prep-16">HR 常见题与反问清单</a></div></div><div class="toc-group"><span class="toc-label">十一 · AI 与 Agent</span><div class="toc-links"><a href="#ag-map">Agent 面试地图：五层考点，别只停在「会调 API」</a><a href="#ag-design">Agent 系统设计框架：给任何 Agent 题都能套的六个格子</a><a href="#ag-tools">工具调用深挖：Schema、报错、重试，和 MCP 到底何时才需要</a><a href="#ag-prod">评测、成本与安全：Demo 到生产之间隔着这一节</a><a href="#agent">AI Agent 思路：一个带工具的循环，不是一次问答</a><a href="#sse">SSE 流式：单向推送、断线重连与增量渲染</a><a href="#rag">AI 专题：LLM → RAG → Agent → 评测安全，给模型加约束的四层工程</a><a href="#agent-memory">Agent 上下文管理与记忆：模型本身无记忆，记忆是工程外挂</a></div></div></nav></aside>
 <main class="main"><header class="hero" data-hero="frontend">
 <h1>看图记原理，<br>开口不卡壳。</h1>
 <p>一本按主题组织的前端面试知识手册：十一个分类，从 JavaScript 运行机制、框架原理、渲染与性能，一路到服务端与全栈、系统设计、项目拆解与 AI 与 Agent。每节包含图解、完整讲法、追问与易错点，从左侧目录直达。</p>
@@ -761,6 +761,128 @@ function Price({ id }: { id: string }) {
 <div class="say"><b>一分钟讲法（被要求「连答三道」时的串法）：</b><p>「Vue 的题我按三组答：响应式组核心是收集与缓存——读时收集、computed 脏标记；渲染组核心是少比——同级 diff、key 定身份、编译期把动态点标出来；组件组核心是规矩——props 向下 emit 向上、更新异步批量所以有 nextTick、setup 早于创建期所以没 this。每组我都能再往下展开一层原理，在 Vue2 / Vue3 响应式两节里。」</p></div>
 <div class="trap"><strong>追问预警：</strong>「provide/inject 注入的值改了，子组件更新吗？」→ 默认不响应，传 ref 或 computed 才响应，且修改权应在提供方——顺手说清这点比背 API 更得分。「watchEffect 和 watch 区别？」→ watchEffect 自动收集跑过的依赖、立即执行；watch 要显式声明源、可拿新旧值、可懒执行。</div>
 </section>
+<section class="card" id="vue-more">
+<div class="kicker">二 · 框架原理 · Vue 深挖专练</div><h2>Vue 常见面试题深挖：key 与 Diff 算法、编译优化、响应式清理、nextTick、v-model / slot、KeepAlive 与 scoped CSS</h2>
+<p class="sub">前面几节讲了响应式骨架和十二道速答，这一节把每道题往下挖一层机制：key 在 diff 里具体怎么比、模板怎么变成渲染函数、effect 依赖怎么清理、更新队列怎么排。答题节奏不变：先结论、再机制、最后坑。</p>
+
+<h3>1 · key 有什么用？设为 index 会有什么问题？Vue 的 diff 具体怎么比？（深挖）</h3>
+<p><strong>结论和 React 一致：key 是同级节点的身份。</strong>Vue 判断新旧节点可复用（sameVnode）看 type 与 key 都相同：复用就 patch 更新属性和子节点，保留组件实例状态与 DOM；不同就卸载旧的、挂载新的。没写 key 时按位置就地复用，等价于 key=index。</p>
+<h4>Vue2 双端比较</h4>
+<p>新旧子节点各设头尾四个指针，循环做四种比对：头头、尾尾、旧头对新尾、旧尾对新头，命中就 patch 并移动 DOM、指针内收；四种都不命中，再用新节点的 key 去旧节点建的 key Map 里找，找到就 patch 并把 DOM 挪到当前位置，找不到就新建；最后处理剩余：新节点多出来就批量挂载，旧节点多出来就批量卸载。双端的好处是头插、尾删、反转这类常见操作一轮命中，不用建 Map。</p>
+<h4>Vue3 diff：先同步两端，再用最长递增子序列找最少移动</h4>
+<div class="diagram">
+<div class="flow">
+<div class="node teal"><b>同步头部</b><small>从头比，sameVnode 就 patch<br>对不上停</small></div>
+<div class="arrow">→</div>
+<div class="node blue"><b>同步尾部</b><small>从尾比，sameVnode 就 patch<br>对不上停</small></div>
+<div class="arrow">→</div>
+<div class="node amber"><b>中间未知序列</b><small>新节点 key 建 Map<br>旧节点逐个找位置</small></div>
+<div class="arrow">→</div>
+<div class="node green"><b>最长递增子序列</b><small>不用动的节点挑出来<br>其余才移动 / 挂载</small></div>
+</div>
+</div>
+<p>中间段处理是精髓：先把新节点的 key 建成 Map，遍历旧节点，找到对应新位置就 patch、找不到就卸载，同时记录「新位置 → 旧位置」的映射数组；对这个数组求<strong>最长递增子序列（LIS）</strong>，子序列里的节点相对顺序没变、DOM 不用动，剩下的才移动，新出现的才挂载。例子：<code>[A,B,C,D] → [D,A,B,C]</code>，映射是 D 在旧位置 3、A/B/C 是 0/1/2，LIS 是 A/B/C 这一串，只挪 D 一个。React 同场景贪心判定要挪三个——<strong>Vue3 的移动是理论最少的，代价是算法更复杂</strong>，这句对照答出来很显功底。</p>
+<h4>key=index 的问题（与 React 同理，Vue 特有两点）</h4>
+<ul>
+<li><strong>状态串行：</strong>身份绑位置，头插 / 删除 / 排序 / 筛选后，行组件的内部状态、输入框内容、勾选态、展开态留在原位置、套到新数据上。就地 patch 还会逐行改文本，本该一次插入变成整列更新。</li>
+<li><strong>TransitionGroup 动画失效：</strong>列表进出场和移动动画（FLIP）全靠 key 追踪每个元素，用 index 时动画跟错元素，甚至不触发。</li>
+<li><strong>v-for 与 v-if 同元素：</strong>Vue2 里 v-for 优先级高于 v-if，每行都判断一次；Vue3 里 v-if 优先级更高，此时 v-if 里访问不到 v-for 的变量。正确写法都是先用 computed 过滤再 v-for，顺带把 key 问题和性能一起解决。</li>
+<li>静态列表、只尾部追加、无行内状态时 index 无害；有业务 id 就用 id。主动换 key 同样可用于重置组件状态（如切换实体重置表单）。</li>
+</ul>
+
+<h3>2 · 模板怎么变成界面？编译优化三件套的原理</h3>
+<p><strong>编译管线：模板字符串 → 解析成 AST → 转换（transform，标记动态节点、提升静态节点）→ 生成 render 函数代码。</strong>运行时执行 render 函数产出 VNode 树，再 patch 到 DOM。SFC 的 <code>&lt;template&gt;</code> 在构建期就编译好了，运行时包可以不带编译器（runtime-only），体积更小；只有浏览器里动态编译模板字符串才需要完整版。</p>
+<table>
+<tr><th style="width:24%">优化</th><th>机制</th><th style="width:34%">省了什么</th></tr>
+<tr><td>静态提升 hoistStatic</td><td>纯静态 VNode 只创建一次，后续渲染直接复用同一引用，patch 时跳过</td><td>重复创建与比对</td></tr>
+<tr><td>PatchFlag 补丁标志</td><td>编译期标好节点哪部分会变（文本 / class / style / props），patch 只查标记处</td><td>全量 props 比对</td></tr>
+<tr><td>Block 动态节点收集</td><td>把动态子节点拍平成数组挂在 Block 上，更新时只遍历动态节点，跳过静态子树</td><td>整棵树 diff 变成动态点清单 diff</td></tr>
+<tr><td>cacheHandlers</td><td>事件处理函数缓存复用，不因父组件重渲染生成新函数牵连子组件</td><td>无谓的子组件更新</td></tr>
+</table>
+<p>和 React 对照答：React 是运行时 diff、靠 memo 手动剪枝；Vue 把「哪里会变」在编译期就标出来，运行时只查动态点——<strong>Vue 的模板约束换来了编译期信息</strong>，这是两者性能模型最本质的差别。手写 render 函数 / JSX 就拿不到这套标记，退回全量比对。</p>
+
+<h3>3 · 响应式深挖：effect 依赖清理、trigger 类型、数组与集合</h3>
+<ul>
+<li><strong>依赖清理（分支切换）：</strong>effect 每次重跑前，先把自己从上一轮收集的所有依赖集合里摘掉，再重新收集。否则 <code>cond ? a : b</code> 切换后，改不再读取的 a 还会触发重跑。答「依赖收集」只说 track / trigger 是半套，带上 cleanup 才完整。</li>
+<li><strong>trigger 分类型：</strong>新增属性（ADD）要通知迭代依赖（如 Object.keys、for...in 的 effect），修改已有属性（SET）只通知该 key 的 effect，删除（DELETE）两者都通知。数组改 length 时，通知 length 的 effect 和下标超出新 length 的 effect。只答「set 时通知」会被追问到这里。</li>
+<li><strong>数组方法仪器化：</strong>push / pop 等方法内部会读 length 再写下标，若原样走 Proxy 会自己触发自己。Vue 对这些方法做了特殊处理：暂停收集再执行，避免无限循环；includes / indexOf 还要处理代理对象与原始对象的身份对齐。</li>
+<li><strong>Map / Set：</strong>Proxy 代理不了集合的内部槽位，Vue 专门重写了 get / set / add / delete / forEach 等方法，手动 track / trigger 迭代键。</li>
+<li><strong>逃生舱三件套：</strong><code>shallowReactive / shallowRef</code> 只代理第一层，大列表、第三方实例用它省开销；<code>markRaw</code> 标记对象永不代理（类实例、地图 SDK 对象）；<code>toRaw</code> 取回原始对象。把不可变的大数据、外部库实例塞进深层 reactive 是常见性能坑。</li>
+<li><strong>ref 解包规则：</strong>模板里自动解包、reactive 对象里的 ref 属性自动解包，数组和 Map 里的 ref 不解包。解构 reactive 丢响应性的根源是拿到了普通值快照，用 toRefs 把每个字段转成 ref 才保住连接。</li>
+</ul>
+
+<h3>4 · computed / watch / watchEffect 深挖</h3>
+<table>
+<tr><th style="width:20%"></th><th style="width:40%">机制</th><th>坑</th></tr>
+<tr><td>computed</td><td>懒 effect + 脏标记：依赖变只标 dirty 并通知下游，读 .value 时才重算；没人读就不算</td><td>里面写副作用会破坏缓存语义；返回新对象每次引用都变，下游照样更新</td></tr>
+<tr><td>watch</td><td>显式声明源，源变了走 scheduler 按 flush 时机执行回调，给新旧值</td><td>deep 监听要遍历整个对象收集依赖，大对象贵；源是 reactive 对象时默认深度监听且新旧值同引用</td></tr>
+<tr><td>watchEffect</td><td>立即执行一次，执行中读到的响应式数据自动成依赖，变了重跑</td><td>依赖是动态的，分支没走到的依赖收集不到；拿不到旧值</td></tr>
+</table>
+<p><strong>竞态清理是加分项：</strong>watch 回调里发请求，源快速变化时旧请求可能晚返回覆盖新结果。用回调的第三个参数 <code>onCleanup</code>（watchEffect 是参数函数）注册清理：下一次触发前先执行清理，配合 AbortController 取消旧请求或用序号丢弃。这和 React Effect cleanup 是同一个问题、同一套解法。</p>
+<p><strong>flush 时机：</strong><code>flush: 'pre'</code>（默认）在组件更新前跑，适合改状态；<code>'post'</code> 在 DOM 更新后跑，要读新 DOM 用它；<code>'sync'</code> 同步触发，每次改都跑，容易重复执行，只在特殊场景用。</p>
+
+<h3>5 · nextTick 与更新队列原理</h3>
+<p><strong>机制：响应式触发不直接重渲染，而是把组件更新 job 塞进队列，队列在微任务里统一 flush。</strong>同一轮同步代码改十次状态，组件只更新一次。队列按组件 id 排序保证父先于子更新（父更新可能卸载子，先更新子是白做），同一 job 去重。nextTick 就是把回调排到这批 flush 之后执行，底层优先用 Promise.then 微任务。所以 nextTick 里能读到更新后的 DOM，但它不是「等一帧」，不保证浏览器已绘制；要等绘制完成用 requestAnimationFrame。</p>
+<ul>
+<li>flush 分 pre / post 两条队列：watch 的 pre 回调、组件渲染 job 在主队列，post watch 和 updated 钩子在 post 队列，DOM 落地后才跑。</li>
+<li>在 updated / post 回调里再改状态会开启新一轮队列，改不好就是无限更新循环，Vue 有递归更新次数上限保护并报错。</li>
+<li>追问「为什么异步更新」：同步更新意味着改一个字段就 diff 一次，批量合并把一轮内的多次修改压成一次渲染，是响应式框架的标配取舍；代价是改完立刻读 DOM 读到旧值，所以才有 nextTick。</li>
+</ul>
+
+<h3>6 · v-model 原理？props / emit 为什么单向？</h3>
+<p><strong>v-model 是语法糖：</strong>组件上 <code>v-model="x"</code> 等价于 <code>:modelValue="x" @update:modelValue="x = $event"</code>。Vue3 支持多个 v-model（<code>v-model:title</code>、<code>v-model:visible</code>）和自定义修饰符；原生元素上则是 value + input 事件，.lazy 改成 change 事件、.number 做类型转换、.trim 去空格。Vue2 的 .sync 是同一思路的旧写法。</p>
+<p><strong>单向数据流的原因：</strong>props 只读、子组件改数据必须 emit 通知父组件改。数据来源唯一，改动路径可追踪；子组件直接改 props 对象里的字段虽然能生效（引用共享），但绕过了通知，父组件不知道、其他兄弟组件不会同步，是经典隐蔽 bug。需要双向的场景一律 v-model 把「改」显式变成事件。</p>
+
+<h3>7 · slot 原理？provide / inject 与 attrs 透传</h3>
+<ul>
+<li><strong>slot 本质是函数：</strong>父组件传给子组件的插槽内容编译成函数，子组件渲染时调用它。作用域规则由此而来——插槽内容在父组件作用域编译，能读父组件数据；子组件通过作用域插槽把自己的数据当参数传给这个函数，父组件才能拿到行数据渲染自定义内容。默认 / 具名 / 作用域插槽只是「传几个函数、带不带参」的区别。</li>
+<li><strong>provide / inject：</strong>沿组件树向下注入，跳过中间层。默认注入的是普通值不响应，传 ref / reactive / computed 才响应；修改权收在提供方，注入方只读，需要改就注入一个方法。key 用 Symbol 防命名冲突。适合主题、表单上下文这类「祖先定、后代用」的场景，不是全局状态的替代品——来源不透明、跨树用不了。</li>
+<li><strong>attrs 透传：</strong>没被 props 声明的属性落进 attrs，默认自动透传到根元素。封装基础组件时关掉自动透传（inheritAttrs: false）再手动 v-bind="$attrs" 到目标元素，避免 class / 事件落错地方。Vue3 里事件监听也进 attrs，.native 修饰符已移除。</li>
+</ul>
+
+<h3>8 · Composition API 为什么好？composable 共享状态吗？data 为什么是函数？</h3>
+<p><strong>Options API 的问题是逻辑按选项类型拆散</strong>：一个功能的数据、计算、监听、生命周期分散在四个区块，组件大了来回跳；复用靠 mixins，来源不透明、命名冲突、隐式耦合。Composition API 按功能组织代码，复用抽成 composable 函数，输入输出在调用处一目了然。</p>
+<ul>
+<li><strong>composable 复用逻辑不共享状态</strong>（和 React 自定义 Hook 同理）：每次调用各自建 ref。要共享就把状态定义在函数外做模块级单例，或用 Pinia——但模块级单例在 SSR 下会跨请求串数据，服务端场景必须用 Pinia 这类按请求隔离的方案，这句是加分项。</li>
+<li><strong>data 为什么是函数（Vue2 / Options）：</strong>组件会被复用成多个实例，data 写成对象字面量会让所有实例共享同一份引用，改一个全变。函数每次返回新对象，实例间隔离。根实例只创建一个所以可以写对象。</li>
+<li><strong>setup 时机：</strong>在 beforeCreate 之前执行，没有 this，props 是第一个参数且是响应式的——解构 props 会丢响应性，要用 toRef / toRefs 或直接 props.xxx 访问。&lt;script setup&gt; 是编译期语法糖，顶层变量自动暴露给模板，defineProps / defineEmits / defineExpose 都是编译宏。</li>
+</ul>
+
+<h3>9 · KeepAlive 原理？activated / deactivated</h3>
+<p><strong>KeepAlive 是缓存组件实例的容器：</strong>子组件切走时不卸载，而是把 VNode 存进缓存 Map、DOM 移到隐藏容器；切回来直接取缓存重新激活，状态、滚动位置、表单输入全保留，跳过 created / mounted，只触发 activated / deactivated。</p>
+<ul>
+<li>include / exclude 按组件 name 匹配缓存范围，max 设上限后用 LRU 淘汰最久没用的缓存，防止内存无限涨。</li>
+<li>典型场景：Tab 页、列表进详情再返回保留筛选和滚动。代价是内存占用和状态过期——缓存页数据可能陈旧，activated 里要决定是否刷新。</li>
+<li>和路由配合时 key 要注意：同一组件不同参数（如详情页 id 不同）共用一份缓存会串数据，用 route fullPath 做 key 区分，或在 activated 里按参数重新拉取。</li>
+</ul>
+
+<h3>10 · Teleport / Transition / Suspense 原理</h3>
+<ul>
+<li><strong>Teleport：</strong>把 DOM 渲染到指定容器（弹窗挂 body 躲 overflow / z-index），组件树关系不变：props、事件、provide/inject 照常。对应 React 的 Portal，机制同理——逻辑树与 DOM 树分离。</li>
+<li><strong>Transition：</strong>在元素插入 / 移除时按阶段加减 CSS 类（enter-from → enter-active → enter-to），靠 transitionend 或超时判定结束；JS 钩子可接管做编程式动画。TransitionGroup 给列表每一项做进出场，移动动画用 FLIP：先记录旧位置、更新后量新位置、算位移差用 transform 补间——所以它强依赖 key 追踪元素身份。</li>
+<li><strong>Suspense（Vue 版）：</strong>等异步组件 / async setup 完成前显示 fallback。机制是收集子树里的异步依赖，全部 resolve 才切换。和 React 版同名同思路，但 Vue 里 async setup 必须配 Suspense 边界否则警告。</li>
+</ul>
+
+<h3>11 · scoped CSS 原理？样式穿透</h3>
+<p><strong>编译期给组件模板每个元素加唯一属性 <code>data-v-xxxxxx</code>，同时把样式选择器改写成带该属性的版本</strong>（<code>.title</code> → <code>.title[data-v-xxxxxx]</code>），靠属性选择器实现作用域隔离，不是 Shadow DOM。子组件根元素会同时带上父子两个 data-v，所以父组件能给子组件根元素定样式，但改不到子组件内部。</p>
+<ul>
+<li>穿透子组件内部用 <code>:deep(.el-input__inner)</code>，编译后把 data-v 限定在 deep 之前的部分。滥用 deep 等于放弃隔离，封装组件时优先用 CSS 变量暴露可定制项。</li>
+<li>样式里用 <code>v-bind(color)</code> 把响应式值绑成 CSS 变量注入，主题色、动态尺寸走这条路，不用手写 style 拼接。</li>
+<li>scoped 只隔离选择器匹配，不隔离继承：font、color 这类可继承属性照样从父级传进来。</li>
+</ul>
+
+<h3>12 · Vue 性能优化清单与 SSR 水合</h3>
+<ul>
+<li><strong>减少响应式开销：</strong>大列表 / 大对象用 shallowRef 整体替换而非深层代理；纯展示数据 markRaw；v-once 渲染一次永不更新；v-memo 按依赖数组决定子树是否跳过更新（对应 React memo，但粒度在模板子树）。</li>
+<li><strong>减少渲染量：</strong>computed 缓存派生值别在模板里调方法（方法每次渲染都执行）；v-show 与 v-if 取舍——频繁切换用 v-show（只切 display），条件很少成立用 v-if（不渲染不建 DOM）；长列表虚拟滚动；路由组件懒加载拆包。</li>
+<li><strong>key 与结构：</strong>列表 key 用业务 id 保证复用与最少移动；避免 v-for 里嵌套复杂计算，先 computed 整理好数据。</li>
+<li><strong>SSR 水合：</strong>服务端输出 HTML，客户端按 VNode 树认领已有 DOM 并绑事件。水合不一致（mismatch）根源同 React：渲染里用了 Date、随机数、window、按环境格式化的内容。setup 在服务端执行、mounted 不执行，浏览器 API 放 mounted 或客户端判断里；模块级单例状态跨请求串数据，状态必须按请求创建。</li>
+</ul>
+
+<div class="say"><b>一分钟讲法（直接背）：</b><p>「Vue 这组题我抓三条线。身份线：key 加 type 决定节点是不是同一个，Vue3 diff 先同步头尾、中间段按 key 建 Map 再用最长递增子序列找最少移动，所以移动是理论最少的；key 用 index 把身份绑在位置上，增删排序时状态串行、TransitionGroup 动画也失效。编译线：模板编译成 render 函数时就标好动态点——静态提升、PatchFlag、Block 收集，运行时只查动态节点，这是模板约束换来的信息，React 没有。响应式线：track 收集、trigger 按新增修改删除分类型通知，effect 重跑前先清理旧依赖防分支残留；更新不直接渲染，进队列去重排序、微任务批量 flush，nextTick 排在 flush 之后。v-model 是 props 加 update 事件的糖，slot 是父作用域编译的函数，KeepAlive 缓存实例靠 activated 唤醒，scoped 靠 data-v 属性改写选择器。」</p></div>
+<div class="trap"><strong>追问预警：</strong>①「Vue3 diff 为什么移动最少？」→ 中间段求最长递增子序列，子序列内节点不动。②「watch 和 computed 哪个先执行？」→ 看 flush 时机，默认 pre 在组件更新前。③「解构 props 为什么丢响应性？」→ props 是响应式对象，解构拿到普通值快照，用 toRef。④「composable 能共享状态吗？」→ 默认不共享，模块级单例能共享但 SSR 串数据。⑤「scoped 是 Shadow DOM 吗？」→ 不是，是 data-v 属性加选择器改写。</div>
+</section>
+
 <section class="card" id="vue-upgrade">
 <div class="kicker">二 · 框架原理</div><h2>Vue2 升 Vue3 要考虑什么：一张清单 + 一条渐进路线</h2>
 <p class="sub">对比一节讲「两代有什么不同」，这一节讲「真要升，你得盘什么」。面试官问升级，考的不是背破坏性变更，而是<strong>盘点、路线、生态、风控</strong>四件事有没有章法。先说策略再说清单：<strong>渐进迁移，绝不推倒重写。</strong></p>
@@ -1065,6 +1187,150 @@ function onChange(value) {
 <div class="say"><b>一分钟讲法（直接背）：</b><p>「这七个点我按一个模型记：渲染快照决定闭包读到哪一帧的值，所以依赖数组是声明 Effect 同步了哪些数据，缺了读旧值、多了不稳定引用反复跑。memo 和 useCallback 不是默认加，只有引用稳定性被 memo 子组件、Effect 依赖或 Context 消费时才值得，优化先靠状态下沉和拆组件。key 决定组件身份，列表用稳定业务 ID，换 key 也能主动重置状态。受控非受控看状态归谁，需要联动校验和撤销就受控。并发渲染让输入这类紧急更新不被大列表堵住，Suspense 管数据没到时的占位，错误边界管渲染崩了时的故障隔离，事件和异步错误它接不住。最后服务端组件负责取数和结构、不进浏览器包，客户端组件负责交互但也会服务端预渲染，边界往叶子推。」</p></div>
 <div class="trap"><strong>追问预警：</strong>①「useCallback 能防重渲染吗？」→ 不能，子组件没 memo 就照样渲染，它只稳引用。②「key 用 index 行不行？」→ 静态列表可以，增删排序筛选会让状态串位。③「Suspense 能自己 fetch 吗？」→ 不能，它只是等待状态的边界，请求要靠数据层。④「错误边界能接接口报错吗？」→ 直接接不住，异步错误要自己处理或写入状态再抛。⑤「客户端组件是不是 CSR？」→ 不是，它服务端预渲染、浏览器水合；纯 CSR 是没有服务端 HTML 的那一种。</div>
 </section>
+<section class="card" id="react-more">
+<div class="kicker">二 · 框架原理 · React 深挖专练</div><h2>React 常见面试题深挖：key 身份与列表 Diff、重渲染、Context、Ref、Effect 时机、事件、Hydration 与 React 19</h2>
+<p class="sub">前面三节讲了更新流程、Fiber / Diff / Hooks 骨架和七个陷阱，这一节补其余高频题，并把 key 展开到算法层。每道题按「先结论、再机制、最后坑」答；机制讲到能推导出坑为止，不背 API 清单。</p>
+
+<h3>1 · key 到底有什么用？设为 index 会有什么问题？（深挖）</h3>
+<p><strong>结论：key 是同一父级下、兄弟节点之间的身份标识。</strong>React 判断新旧节点是不是「同一个」，看的是<strong>类型 type + key</strong> 两件事：都相同就复用旧 Fiber，连同它的组件 state、DOM 节点、焦点、滚动位置、未受控输入值一起保留，只更新 props；有一项不同，就卸载旧的、挂载新的，state 清零。key 本身不是给性能加速的开关，它决定的是<strong>状态归谁</strong>，性能只是身份认对之后的副产品。</p>
+<div class="diagram">
+<table>
+<tr><th style="width:26%">场景</th><th>React 怎么判断</th><th style="width:34%">结果</th></tr>
+<tr><td>同 type + 同 key</td><td>同一个组件的新一帧</td><td>复用 Fiber / DOM / state，更新 props</td></tr>
+<tr><td>同 type + key 变了</td><td>两个不同组件</td><td>旧的卸载（cleanup 跑）、新的挂载（state 重置）</td></tr>
+<tr><td>type 变了（div→span、A→B）</td><td>不同组件，哪怕 key 相同</td><td>整棵子树删了重建</td></tr>
+<tr><td>没写 key</td><td>用<strong>下标位置</strong>当隐式身份</td><td>等价于 key=index，警告只是提醒</td></tr>
+</table>
+</div>
+<h4>列表 Diff 算法：key 在哪一步起作用</h4>
+<p>同层列表协调分两轮。第一轮从头按顺序比：新旧 key 相同就复用并继续，一旦对不上就停。第二轮把<strong>剩余旧节点按 key 建成 Map</strong>，逐个新节点去 Map 里按 key 捞旧节点：捞到就复用，捞不到就新建，Map 里剩下的旧节点全部删除。移动判定靠一个 <code>lastPlacedIndex</code>：记住上一个已确认位置的旧下标，新节点对应的旧下标比它小，说明这个节点要往后挪，打上 Placement 标记在 commit 阶段移动 DOM。</p>
+<div class="box"><h4>一个能显出 React 与 Vue 差异的例子</h4>
+<p>旧列表 <code>[A, B, C, D]</code> 变成 <code>[D, A, B, C]</code>。React 第一轮 A 对 D 对不上立刻停，第二轮建 Map：D 的旧下标是 3，<code>lastPlacedIndex</code> 记为 3；接着 A、B、C 的旧下标 0、1、2 都小于 3，于是三个都被标记移动——实际只需挪 D 一个，React 挪了三个。Vue3 用最长递增子序列找「不用动的最大集合」，这个例子只挪 D。<strong>答法：React 的列表 diff 是贪心策略，简单但移动不是最少的；key 认对身份能保证不重建，但不保证移动最优。</strong></p></div>
+<h4>key=index 的问题，按严重程度排</h4>
+<ul>
+<li><strong>状态串行（最严重）：</strong>身份绑在位置上而不是数据上。头部插入一条，原来第 1 行的组件（key=0）被复用给新数据，它内部的展开态、勾选态、输入中未提交的内容、焦点全留在位置 0，视觉上就是「新行带着旧行的状态」。删除中间一行、排序、筛选同理，状态整体错位一格。</li>
+<li><strong>DOM 状态串行：</strong>非受控输入框的值、视频播放进度、canvas 内容这类 React 不管的 DOM 状态也跟着位置走。受控输入因为 value 由 props 决定看起来没事，但焦点和光标位置仍可能串。</li>
+<li><strong>Effect 误触发 / 漏清理：</strong>组件没卸载只是 props 换了人，依赖 props 的 Effect 会重跑，但「实体切换该做的重置」不会发生，比如行内编辑草稿还在。反过来该保留的订阅也可能被无谓重建。</li>
+<li><strong>性能退化：</strong>头部插入本应只新建一个节点，index 身份下每一行的 props 都变了，整列逐行更新文本和属性，等于把 O(1) 插入做成 O(n) 更新。行数大、行内组件重时明显。</li>
+<li><strong>动画错乱：</strong>过渡动画按身份追踪进出场，身份绑位置会让动画出现在错误的行上。</li>
+</ul>
+<p><strong>什么时候 index 可以用：</strong>列表完全静态、只在尾部追加、永不删除排序筛选、行内没有本地状态和非受控 DOM 状态——四条同时满足才不出问题。实际项目里数据基本都有业务 id，直接用 id，不用纠结。</p>
+<div class="grid2">
+<div class="box"><h4>key 的其他高频追问</h4><ul>
+<li><strong>key 能在子组件 props 里读到吗？</strong>不能，key 是 React 保留字段，不进 props。子组件需要 id 就再传一个普通 prop。</li>
+<li><strong>key 要全局唯一吗？</strong>不用，只在兄弟之间唯一。不同父级下相同 key 互不干扰。</li>
+<li><strong>用随机数 / Date.now() 当 key？</strong>每次渲染 key 都变，等于每帧卸载重挂：state 丢、焦点丢、Effect 反复 cleanup/setup，性能和正确性一起崩。</li>
+<li><strong>重复 key？</strong>Map 里后者覆盖前者，复用关系不可预测，React 会警告，线上表现为偶发串行。</li>
+<li><strong>Fragment 怎么加 key？</strong>列表里用 <code>&lt;Fragment key={id}&gt;</code> 显式写法，短语法 <code>&lt;&gt;</code> 不能带 key。</li>
+</ul></div>
+<div class="box"><h4>主动换 key：把 bug 变成工具</h4><ul>
+<li>切换实体时 <code>key={entityId}</code>，表单组件整体重置，不用手写一堆 setState 清空。</li>
+<li>错误边界重试：换 key 让崩掉的子树重新挂载，而不是只把错误提示藏掉。</li>
+<li>重播动画：换 key 触发重新挂载，入场动画重跑。</li>
+<li>代价：子树 state 全丢、Effect 全重跑。只在「确实要当成新组件」时用。</li>
+</ul></div>
+</div>
+
+<h3>2 · JSX 编译成什么？Element、Component、Fiber 有什么区别？</h3>
+<p><strong>结论：JSX 是语法糖，编译成函数调用，返回的是普通 JS 对象（React Element），不是 DOM，也不是组件实例。</strong>现代 JSX 转换（automatic runtime）把 <code>&lt;Foo a={1}&gt;hi&lt;/Foo&gt;</code> 编译成 <code>jsx(Foo, { a: 1, children: 'hi' })</code>，不需要再手动 import React。Element 本质是 <code>{ type, key, props }</code> 的不可变描述：「想要一个什么类型的节点、身份是什么、参数是什么」。</p>
+<table>
+<tr><th style="width:20%"></th><th style="width:40%">是什么</th><th>生命周期</th></tr>
+<tr><td>Element</td><td>描述对象，渲染时新建，用完即弃</td><td>一帧</td></tr>
+<tr><td>Component</td><td>函数（或类），输入 props 输出 Element 树</td><td>代码定义，常驻</td></tr>
+<tr><td>Fiber</td><td>React 内部的工作单元：挂 state、Hook 链表、副作用标记、父子兄弟指针</td><td>跨帧复用，靠 type+key 认领</td></tr>
+<tr><td>DOM 节点</td><td>commit 阶段才真正创建 / 修改的宿主节点</td><td>卸载时移除</td></tr>
+</table>
+<p>追问「组件为什么首字母大写」：小写标签编译成字符串 type（<code>jsx('div', ...)</code>），大写编译成变量引用。写成小写 <code>&lt;foo /&gt;</code>，React 会把它当未知 DOM 标签。追问「Element 为什么不可变」：它是一帧的快照描述，协调阶段拿新旧两份描述比对，改了描述等于改了考卷，diff 结果不可信。</p>
+
+<h3>3 · 什么会触发重渲染？为什么 state 必须不可变更新？</h3>
+<p><strong>触发源只有四类：</strong>自身 state 更新、父组件重渲染（默认带着子组件一起，除非 memo 拦下）、消费的 Context value 变了、外部 store 订阅通知（useSyncExternalStore）。注意「props 变了」不是独立触发源——props 变化必然来自父组件重渲染这一帧。重渲染指<strong>重新执行组件函数</strong>，不等于改 DOM；函数跑完 diff 没变化，DOM 一动不动，所以「重渲染」本身不贵，贵的是函数里和子树里的计算量。</p>
+<p><strong>不可变更新的原因是比较方式：</strong>React 判断「变没变」用的是 <code>Object.is</code> 引用比较。直接 <code>state.list.push(x); setState(state)</code>，引用没变，React 可能直接 bail out 跳过渲染，界面不更新；就算这次勉强更新了，memo 子组件、Effect 依赖、Context 消费者全都靠引用比较判断，突变会让整条链的判断失效。不可变更新（新对象、新数组、只换改动路径上的引用）还带来结构共享：没改的子树引用不变，memo 能剪枝；旧快照还留着，并发渲染被打断重来时有干净的基准。</p>
+<ul>
+<li><strong>setState 传相同值会渲染吗？</strong>React 先用 Object.is 做 eager bailout：新旧相同可能直接跳过调度；但若队列里还有其他待处理更新，仍会跑一帧再确认。别依赖「传相同值一定不渲染」写逻辑。</li>
+<li><strong>组合模式为什么能防重渲染：</strong>父组件把 <code>children</code> 作为 prop 传进来时，children 的 Element 是在更上层创建的，父组件自身 state 变化重渲染时 children 引用不变，React 对这棵子树直接 bail out。把频繁变化的状态和稳定子树拆到不同层级，比到处 memo 更根本。</li>
+</ul>
+
+<h3>4 · useState 和 useReducer 怎么选？更新队列原理</h3>
+<p><strong>机制上 useState 就是 useReducer 的特例</strong>：内部都是一条更新队列。调用 setState / dispatch 不是改值，而是把一个 update 塞进 Fiber 上对应 Hook 的队列并调度渲染；渲染时按队列顺序依次应用 update 算出新 state。函数式更新 <code>setCount(c =&gt; c + 1)</code> 之所以能连加，是因为队列里存的是函数，应用时拿到的是上一步的结果；而 <code>setCount(count + 1)</code> 存的是算好的值，连写两次都是同一个旧快照加一。dispatch 和 setState 的函数身份跨渲染稳定，可以放心不进依赖数组。</p>
+<p><strong>选型：</strong>单个独立值、更新逻辑简单用 useState；多个字段联动变化、下一个状态依赖复杂规则、更新入口多（表单、编辑器、状态机）用 useReducer，把「怎么变」收进一个纯函数，可单测、可回放。reducer 必须纯：渲染阶段可能被并发打断重跑，里面写请求、改外部变量会重复执行。追问「reducer 里能发请求吗」：不能，请求放事件处理或 Effect，拿到结果再 dispatch。</p>
+
+<h3>5 · useRef 和 useState 区别？ref 怎么传给子组件？</h3>
+<p><strong>useRef 返回一个跨渲染稳定的 <code>{ current }</code> 对象，改 current 不触发渲染。</strong>它存的是「不需要出现在界面上、但要跨帧记住」的东西：DOM 节点、定时器 id、上一次的值、订阅句柄。useState 存「变了界面要跟着变」的值。把界面数据塞 ref 再手动刷 DOM，等于绕开 React 数据流，后面所有优化和并发假设都失效。</p>
+<ul>
+<li><strong>回调 ref：</strong><code>ref={node =&gt; {...}}</code> 在挂载时收到节点、卸载时收到 null（React 19 起回调可返回清理函数）。测量尺寸、绑定第三方库用它比 useEffect+ref 更直接。</li>
+<li><strong>把 ref 传给子组件：</strong>React 19 起函数组件可直接把 ref 当普通 prop 接收；19 之前要用 <code>forwardRef</code> 包一层，因为 ref 和 key 一样是保留字段、不进 props。</li>
+<li><strong>useImperativeHandle：</strong>子组件只暴露 <code>focus()</code>、<code>scrollTo()</code> 这类命令式方法给父组件，而不是把整个 DOM 交出去。适合输入框、播放器、地图这类命令式控件；能用 props 声明式表达的不要走这条路。</li>
+<li>渲染期间读 / 写 ref.current 是反模式：并发渲染可能丢弃这一帧，读到的可能是未提交的值。ref 的读写放事件和 Effect 里。</li>
+</ul>
+
+<h3>6 · useContext 原理与性能坑</h3>
+<p><strong>Context 是依赖注入式的传递机制，不是状态管理。</strong>Provider 把 value 放进 Fiber 树，消费者渲染时沿父链向上读最近的 Provider。传播机制的关键：<strong>value 引用一变，所有消费者全部重渲染</strong>，哪怕某个消费者只用了 value 里没变的那一字段——Context 没有选择器（selector），粒度就是整个 value。这也是它和 Redux / Zustand 的本质区别：后者订阅后各自用 selector 挑字段、比较后才决定渲染。</p>
+<ul>
+<li>Provider 的 value 每次渲染新建对象字面量，等于每帧通知所有消费者。value 要么是原始值，要么 useMemo 稳住。</li>
+<li>拆分 Context：把高频变的（如实时位置）和低频变的（如主题、登录用户）拆成两个 Provider，消费者只订阅需要的那个。</li>
+<li>状态与 dispatch 分开两个 Context：只派发不读状态的组件不被状态变化牵连（dispatch 身份本身稳定）。</li>
+<li>memo 拦不住 Context：子组件被 memo 包住，但它消费的 Context 变了，照样重渲染——Context 传播绕过 memo 的 props 比较。</li>
+<li>适合 Context 的：主题、语言、登录用户、权限这类低频全局值。高频、细粒度、跨页共享上外部 store。</li>
+</ul>
+
+<h3>7 · useEffect / useLayoutEffect 时机？commit 分几个阶段？StrictMode 为什么双调用？</h3>
+<p><strong>commit 阶段分三步：</strong>mutation（改 DOM、跑 ref 的 detach）、layout（同步跑 useLayoutEffect 的 cleanup 和 setup，此时 DOM 已更新但浏览器还没绘制）、passive（绘制之后异步跑 useEffect）。所以 useLayoutEffect 里测尺寸、改位置不会闪烁——用户还没看到那一帧；代价是它阻塞绘制，里面做重活直接掉帧。默认用 useEffect，只有「必须在绘制前修正布局」才用 layout 版。还有一个 useInsertionEffect，在 layout 之前、专给 CSS-in-JS 注入样式，业务代码基本用不上，知道它存在即可。</p>
+<ul>
+<li><strong>cleanup 顺序：</strong>依赖变化时，先跑上一次的 cleanup 再跑新 setup；卸载时跑最后一次 cleanup。子组件的 Effect 先于父组件（自底向上），和挂载完成顺序一致。</li>
+<li><strong>StrictMode 双调用：</strong>仅开发环境，故意把组件函数、Effect 的 setup+cleanup 各跑两遍，暴露不纯渲染和没写 cleanup 的订阅。生产环境不双跑。Effect 里订阅了没退订、请求了没取消，StrictMode 下立刻现形——这是帮你查 bug，不是 bug 本身。</li>
+<li>Fiber 侧对应关系：render 阶段 beginWork 自顶向下处理、completeWork 自底向上收集副作用标记；commit 阶段按标记一次性执行。render 可中断可丢弃，commit 不可中断——Effect 的时机问题全部从这条推出来。</li>
+</ul>
+
+<h3>8 · 自定义 Hook 原理？和 HOC、Render Props 什么关系？</h3>
+<p><strong>自定义 Hook 就是普通函数，内部调用其他 Hook，把状态逻辑抽出来复用。</strong>关键误解要先破：它复用的是<strong>逻辑</strong>，不是状态——两个组件调用同一个 useXxx，各自在自己的 Fiber 上建独立的 Hook 链表，状态互不共享。想共享状态要把状态提升、放 Context 或外部 store，Hook 本身不解决共享。</p>
+<table>
+<tr><th style="width:22%">方案</th><th>复用方式</th><th style="width:36%">主要代价</th></tr>
+<tr><td>HOC 高阶组件</td><td>函数包组件，注入 props</td><td>嵌套层级深、props 来源不透明、多 HOC 命名冲突</td></tr>
+<tr><td>Render Props</td><td>把渲染函数当 children 传进去</td><td>回调嵌套、每次渲染新建函数</td></tr>
+<tr><td>自定义 Hook</td><td>函数调用，返回状态与方法</td><td>必须遵守 Hook 规则（顶层调用、顺序稳定）</td></tr>
+</table>
+<p>演进主线一句话：三者解决同一个问题——状态逻辑复用；Hook 赢在不增加组件层级、数据来源在代码里一眼可见。命名以 use 开头不是风格要求，是让 lint 能检查 Hook 规则。</p>
+
+<h3>9 · 合成事件原理？Portal 为什么事件还能冒泡回父组件？</h3>
+<p><strong>React 不给每个 DOM 节点绑监听，而是把事件委托到根容器</strong>（React 17 起是 root 容器，16 及之前是 document）。原生事件冒泡到根，React 按 Fiber 树路径（不是 DOM 路径）构造合成事件、依次调用捕获与冒泡阶段的处理器。好处：监听数量恒定、批处理统一、跨浏览器抹平差异。React 17 起事件池已移除，事件对象不再被回收复用，不需要再 <code>e.persist()</code>。</p>
+<ul>
+<li><strong>stopPropagation 分两层：</strong>合成事件里调用它，停的是 React 树上的传播；原生监听里调用它并阻止冒泡到根，React 根本收不到这个事件。「点了没反应」先查有没有原生层把委托链断了。</li>
+<li><strong>Portal：</strong><code>createPortal(children, domNode)</code> 把 DOM 渲染到别处（弹窗挂到 body 尾部，躲开父级的 overflow / z-index 限制），但在 React 树里它仍是父组件的孩子：Context 照常向下传，合成事件照常沿 React 树冒泡回父组件，哪怕 DOM 上隔了十万八千里。这正是「事件按 Fiber 树分发」的直接推论。</li>
+<li>非冒泡事件（focus、blur、scroll 等）React 用捕获阶段或专门监听模拟，答到「委托 + 按树分发」这一层即可。</li>
+</ul>
+
+<h3>10 · React.lazy / Suspense 挂起机制？startTransition 与 useDeferredValue 区别？</h3>
+<p><strong>Suspense 的机制是「抛 Promise」：</strong>子组件渲染时发现资源没准备好，就 throw 一个 Promise；React 捕获后找最近的 Suspense 边界显示 fallback，并订阅这个 Promise，resolve 后重新渲染子树。React.lazy 内部就是这套：首次渲染触发动态 import，未完成时抛 Promise，完成后再渲染真实组件。所以普通 useEffect 请求不触发 Suspense——它没抛 Promise。lazy 组件必须配 Suspense 边界，加载失败还要配错误边界接住 import 报错；预加载可以在 hover / 路由预取时提前调用 import 把包拉下来。</p>
+<table>
+<tr><th style="width:24%"></th><th style="width:38%">startTransition / useTransition</th><th>useDeferredValue</th></tr>
+<tr><td>标记对象</td><td>标记一次<strong>更新</strong>为低优先级</td><td>标记一个<strong>值</strong>可以滞后</td></tr>
+<tr><td>典型场景</td><td>自己触发的更新：切 Tab、筛选大列表</td><td>值来自 props / 上层，自己控制不了更新源头</td></tr>
+<tr><td>额外能力</td><td>useTransition 给 isPending 显示过渡状态</td><td>比较新旧值判断是否滞后中</td></tr>
+<tr><td>共同点</td><td colspan="2">都不是防抖：没有固定延迟，紧急更新（输入、点击）先完成，低优先渲染可被打断重来；旧界面保留不闪 fallback</td></tr>
+</table>
+
+<h3>11 · Hydration 是什么？mismatch 为什么发生？</h3>
+<p><strong>Hydration（水合）是客户端接管服务端 HTML 的过程：</strong>服务端先输出完整 HTML 让用户立刻看到内容，客户端 JS 加载后 React 按组件树把事件监听和状态「注」到已有 DOM 上，而不是重新创建。选择性水合（React 18）配合 Suspense 边界：慢区块可以晚水合，用户先点击的区块优先水合。</p>
+<ul>
+<li><strong>mismatch 的根因：</strong>服务端渲染结果和客户端首帧渲染结果不一致——渲染里用了 Date.now()、Math.random()、window / localStorage、按语言环境格式化的数字日期、浏览器插件改了 DOM。React 发现对不上会警告并可能整棵客户端重渲染，SSR 的收益全丢。</li>
+<li><strong>修法：</strong>首帧渲染只用两端一致的数据；浏览器专属内容放 useEffect 里挂载后渲染，或用「挂载后才显示」的门控；时间戳这类实在无法一致的局部文本可用 suppressHydrationWarning 只压这一处，不要整页压。</li>
+<li>流式 SSR（renderToPipeableStream）先发外壳和骨架、慢区块好了再流式补，与 Suspense 边界一一对应；renderToString 是等全部渲染完一次性返回，慢区块拖住整页。</li>
+</ul>
+
+<h3>12 · useSyncExternalStore 为什么存在？React 19 新东西怎么答？</h3>
+<p><strong>useSyncExternalStore 解决并发渲染下的 tearing（撕裂）：</strong>外部 store（Redux、Zustand 底层、浏览器 API 如 online 状态）在渲染中途被改，同一帧里不同组件读到不同版本的值，界面自相矛盾。它要求提供 subscribe 和 getSnapshot：渲染时读快照，store 变化时强制同步重渲染保证一致；getServerSnapshot 给 SSR 用。自己写外部状态订阅、或封装浏览器 API 时用它，不要用 useEffect+useState 手搓订阅——那正是 tearing 和漏更新的来源。getSnapshot 必须返回缓存引用，每次新建对象会无限循环渲染。</p>
+<ul>
+<li><strong>Actions 与 useActionState：</strong>把异步提交（表单、mutation）建模成 Action，框架管 pending 状态、错误回填、乐观更新的回滚。useOptimistic 先按预期结果渲染，请求失败自动退回真实状态——答的时候落到「异步状态机被框架接管」，别只背 API 名。</li>
+<li><strong>use()：</strong>可以在条件和循环里调用的特殊 Hook，读 Promise（配合 Suspense 挂起）或 Context。它打破了 Hook 不能条件调用的规则，因为它不占 Hook 链表槽位——正好和 Hooks 原理那一节呼应。</li>
+<li><strong>ref as prop、Context 直接当 Provider</strong>（<code>&lt;ThemeContext value={...}&gt;</code>）：19 把两个历史包袱简化了，答版本题时提一句即可。</li>
+<li><strong>useId：</strong>生成服务端 / 客户端一致的唯一 id，给 label 与 input 的关联、aria 属性用；它不是给列表 key 用的，key 仍用业务 id。</li>
+<li><strong>React Compiler 方向：</strong>编译期自动记忆化，减少手写 memo / useCallback。答法落到取舍：手写缓存的心智负担换编译器约束（组件必须纯、遵守规则），存量代码要先过规则检查才能受益。</li>
+</ul>
+
+<div class="say"><b>一分钟讲法（直接背）：</b><p>「React 这组题我抓一条身份线和一条调度线。身份线：key 加 type 决定组件是不是同一个，复用就保留 state 和 DOM；key 用 index 等于把身份绑在位置上，头插、删除、排序时状态和焦点串行，整列还逐行更新。列表 diff 第一轮顺序比、第二轮按 key 建 Map 捞旧节点，移动靠 lastPlacedIndex 贪心判定，所以移动不是最少的，这点和 Vue3 的最长递增子序列不同。调度线：重渲染由 state、父组件、Context、外部 store 四类触发，比较全靠 Object.is，所以更新必须不可变；Effect 在 commit 的 layout 和 passive 两阶段跑，layout 在绘制前、passive 在绘制后。Context 没有选择器，value 一变消费者全渲染，要拆分或上外部 store；外部 store 订阅用 useSyncExternalStore 防并发撕裂。Portal 和合成事件都按 React 树走，所以 DOM 在别处事件照样冒泡回来；Hydration 对不上是因为两端首帧不一致，首帧只用一致数据。」</p></div>
+<div class="trap"><strong>追问预警：</strong>①「key 加了为什么还重渲染？」→ key 管身份不管渲染，父组件重渲染子组件照样跑，防渲染靠 memo 和状态下沉。②「memo 包了为什么 Context 变了还渲染？」→ Context 传播绕过 props 比较。③「useEffect 里请求为什么不触发 Suspense？」→ Suspense 靠抛 Promise，Effect 请求没抛。④「ref 改了为什么界面没变？」→ ref 不触发渲染，界面数据放 state。⑤「自定义 Hook 能共享状态吗？」→ 不能，复用逻辑不共享状态，各调用各的。</div>
+</section>
+
 <section class="card" id="state">
 <div class="kicker">框架 · 16C · 状态管理六库对照 ★</div><h2>状态管理原理：Redux / Zustand / MobX / Atom / Vuex / Pinia</h2>
 <p class="sub">一句话先分三派：<strong>单向数据流派</strong>（Redux、Vuex、Pinia、Zustand——状态怎么变必须可追溯）、<strong>响应式派</strong>（MobX——直接改，框架自动追踪谁在用）、<strong>原子派</strong>（Jotai / Recoil——没有大 store，状态拆成一颗颗 atom 按需组合）。面试考的不是 API，是「更新怎么被触发、谁被通知、为什么不会多渲染」。</p>
